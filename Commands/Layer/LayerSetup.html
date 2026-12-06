@@ -1,0 +1,544 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="../../res/fonts/fonts.css">
+  <link rel="stylesheet" href="../../res/bento.css">
+  <link rel="stylesheet" href="../../res/site.css">
+  <link rel="stylesheet" href="../../res/tree.css">
+  <link rel="stylesheet" href="../../res/sibling.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  
+  <title>Layer Setup</title>
+</head>
+<body id="site-body" onload="sLoaded()">
+    <script>
+        // Restore the TOC panel state before first paint (default: collapsed).
+        try { if (localStorage.getItem("bento-toc") == "open") document.body.classList.add("toc-open"); } catch (e) { }
+    </script>
+    <header id="site-header">
+        <div id="header-logo"><img src="../../img/white-logo.png" width="103" height="34" /></div>
+        <div><p>Pix User Manual</p></div>
+    </header>
+    <div id="site-main">
+        <nav id="site-nav">
+            <div class="treesite">
+ <ul>
+  <li><button class="tree blank"></button><a href="../../Index.html">Welcome to Pix</a></li>
+  <li><button class="tree blank"></button><a href="../../Overview.html">Toolbar overview</a></li>
+  <li>
+   <button class="tree closed"></button>
+   <a href="../../Workflows/Index.html">Workflows</a>
+   <ul class="hide">
+    <li><button class="tree blank"></button><a href="../../Workflows/ExtractParts.html">Extract Parts</a></li>
+    <li><button class="tree blank"></button><a href="../../Workflows/CleanImport.html">Cleaning up an imported drawing</a></li>
+    <li><button class="tree blank"></button><a href="../../Workflows/AutocleanupOverview.html">Autocleanup at a Glance</a></li>
+    <li><button class="tree blank"></button><a href="../../Workflows/Technology.html">Annotate Technology</a></li>
+    <li><button class="tree blank"></button><a href="../../Workflows/Layers.html">Layers at a Glance</a></li>
+    <li><button class="tree blank"></button><a href="../../Workflows/ConstructionLines.html">Construction Lines at a Glance</a></li>
+    <li><button class="tree blank"></button><a href="../../Workflows/SheetMetalOverview.html">Sheet Metal at a Glance</a></li>
+   </ul>
+  </li>
+  <li>
+   <button class="tree closed"></button>
+   <a href="../../Menus/Index.html">Menus</a>
+   <ul class="hide">
+    <li><button class="tree blank"></button><a href="../../Menus/File.html">File Menu</a></li>
+    <li><button class="tree blank"></button><a href="../../Menus/Edit.html">Edit Menu</a></li>
+    <li><button class="tree blank"></button><a href="../../Menus/View.html">View Menu</a></li>
+    <li><button class="tree blank"></button><a href="../../Menus/Part.html">Part Menu</a></li>
+   </ul>
+  </li>
+  <li>
+   <button class="tree open"></button>
+   <a href="../Index.html">Toolbar commands</a>
+   <ul>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Select/Index.html">Select</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Select/Pick.html">Pick</a></li>
+      <li><button class="tree blank"></button><a href="../Select/Info.html">Info</a></li>
+      <li><button class="tree blank"></button><a href="../Select/Measure.html">Measure</a></li>
+      <li><button class="tree blank"></button><a href="../Select/SelectText.html">Select Text</a></li>
+      <li><button class="tree blank"></button><a href="../Select/SelectTriangle.html">Select Triangle</a></li>
+      <li><button class="tree blank"></button><a href="../Select/SelectOuterContour.html">Select Outer Contour</a></li>
+      <li><button class="tree blank"></button><a href="../Select/SelectPolylines.html">Select Polylines</a></li>
+      <li><button class="tree blank"></button><a href="../Select/SelectDimensions.html">Select Dimensions</a></li>
+      <li><button class="tree blank"></button><a href="../Select/SelectHairCross.html">Select Hair Cross</a></li>
+      <li><button class="tree blank"></button><a href="../Select/SelectConcentricCircle.html">Select Outer Concentric Circle</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Line/Index.html">Line</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Line/Line.html">Line</a></li>
+      <li><button class="tree blank"></button><a href="../Line/Lines.html">Polyline</a></li>
+      <li><button class="tree blank"></button><a href="../Line/LineParallel.html">Parallel line</a></li>
+      <li><button class="tree blank"></button><a href="../Line/LinePerp.html">Perpendicular line</a></li>
+      <li><button class="tree blank"></button><a href="../Line/Arc.html">Arc</a></li>
+      <li><button class="tree blank"></button><a href="../Line/Arc2P.html">2-Point arc</a></li>
+      <li><button class="tree blank"></button><a href="../Line/Arc3P.html">3-Point arc</a></li>
+      <li><button class="tree blank"></button><a href="../Line/ArcTangent.html">Tangent-Point arc</a></li>
+      <li><button class="tree blank"></button><a href="../Line/Point.html">Point</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Polyline/Index.html">Polyline</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Polyline/Circle.html">Circle</a></li>
+      <li><button class="tree blank"></button><a href="../Polyline/Circle2P.html">2-Point circle</a></li>
+      <li><button class="tree blank"></button><a href="../Polyline/Circle3P.html">3-Point circle</a></li>
+      <li><button class="tree blank"></button><a href="../Polyline/Rect.html">Rectangle</a></li>
+      <li><button class="tree blank"></button><a href="../Polyline/RectCenter.html">Center-Point rectangle</a></li>
+      <li><button class="tree blank"></button><a href="../Polyline/PolyInscribe.html">Inscribed polygon</a></li>
+      <li><button class="tree blank"></button><a href="../Polyline/PolyCircumscribe.html">Circumscribed polygon</a></li>
+      <li><button class="tree blank"></button><a href="../Polyline/PolyEdge.html">Edge polygon</a></li>
+      <li><button class="tree blank"></button><a href="../Polyline/ExplodePolyline.html">Explode Polyline</a></li>
+      <li><button class="tree blank"></button><a href="../Polyline/JoinPolylines.html">Join Polylines</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Corner/Index.html">Corner</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Corner/Fillet.html">Fillet</a></li>
+      <li><button class="tree blank"></button><a href="../Corner/Chamfer.html">Chamfer</a></li>
+      <li><button class="tree blank"></button><a href="../Corner/InFillet.html">Inside fillet</a></li>
+      <li><button class="tree blank"></button><a href="../Corner/CornerStep.html">Corner step</a></li>
+      <li><button class="tree blank"></button><a href="../Corner/EdgeRecess.html">Edge recess</a></li>
+      <li><button class="tree blank"></button><a href="../Corner/EdgeU.html">Edge U-Cut</a></li>
+      <li><button class="tree blank"></button><a href="../Corner/EdgeV.html">Edge V-Cut</a></li>
+      <li><button class="tree blank"></button><a href="../Corner/KeySlot.html">Key slot</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Extend/Index.html">Extend</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Extend/Trim.html">Trim</a></li>
+      <li><button class="tree blank"></button><a href="../Extend/Extend.html">Extend</a></li>
+      <li><button class="tree blank"></button><a href="../Extend/Divide.html">Divide</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Construction/Index.html">Construction</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Construction/ShiftOrigin.html">Shift Origin</a></li>
+      <li><button class="tree blank"></button><a href="../Construction/ConsLine.html">Construction Line</a></li>
+      <li><button class="tree blank"></button><a href="../Construction/ConsHorz.html">Horizontal Construction Line</a></li>
+      <li><button class="tree blank"></button><a href="../Construction/ConsVert.html">Vertical Construction Line</a></li>
+      <li><button class="tree blank"></button><a href="../Construction/ConsParallel.html">Parallel construction line</a></li>
+      <li><button class="tree blank"></button><a href="../Construction/ConsCircle.html">Construction Circle</a></li>
+      <li><button class="tree blank"></button><a href="../Construction/ConsText.html">Helper Text</a></li>
+      <li><button class="tree blank"></button><a href="../Construction/ConsDel.html">Delete construction lines</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Modify/Index.html">Modify</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Modify/Move.html">Move</a></li>
+      <li><button class="tree blank"></button><a href="../Modify/Rotate.html">Rotate</a></li>
+      <li><button class="tree blank"></button><a href="../Modify/Scale.html">Scale</a></li>
+      <li><button class="tree blank"></button><a href="../Modify/Mirror.html">Mirror</a></li>
+      <li><button class="tree blank"></button><a href="../Modify/RectArray.html">Rectangular array</a></li>
+      <li><button class="tree blank"></button><a href="../Modify/PolarArray.html">Polar array</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Dimension/Index.html">Dimension</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Dimension/Dim2P.html">Linear Dimension</a></li>
+      <li><button class="tree blank"></button><a href="../Dimension/DimBaseline.html">Baseline Dimension</a></li>
+      <li><button class="tree blank"></button><a href="../Dimension/DimContinue.html">Continue Dimension</a></li>
+      <li><button class="tree blank"></button><a href="../Dimension/DimAngle.html">Angle Dimension</a></li>
+      <li><button class="tree blank"></button><a href="../Dimension/DimAngle3P.html">3-Point Angle Dimension</a></li>
+      <li><button class="tree blank"></button><a href="../Dimension/DimRadius.html">Radius Dimension</a></li>
+      <li><button class="tree blank"></button><a href="../Dimension/DimDiameter.html">Diameter Dimension</a></li>
+      <li><button class="tree blank"></button><a href="../Dimension/DimCallout.html">Callout Dimension</a></li>
+      <li><button class="tree blank"></button><a href="../Dimension/DimSegment.html">Segment Dimension</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Shapes/Index.html">Shapes</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Shapes/ParametricDucts.html">Parametric Duct</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Bend/Index.html">Bend</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Bend/EditBend.html">Bend</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../SheetMetal/Index.html">Sheet Metal</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../SheetMetal/BendHelper.html">Bend Helper</a></li>
+      <li><button class="tree blank"></button><a href="../SheetMetal/SupportTriangle.html">Support triangle</a></li>
+      <li><button class="tree blank"></button><a href="../SheetMetal/CreateSymmetrical.html">Create Symmetrical</a></li>
+      <li><button class="tree blank"></button><a href="../SheetMetal/Voronoi.html">Voronoi Perforation</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Cleanup/Index.html">Cleanup</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Cleanup/Join.html">Join</a></li>
+      <li><button class="tree blank"></button><a href="../Cleanup/Decurve.html">Decurve</a></li>
+      <li><button class="tree blank"></button><a href="../Cleanup/RemoveSmallSegs.html">Remove Small Segments</a></li>
+      <li><button class="tree blank"></button><a href="../Cleanup/MarkOpenPlines.html">Mark Open Polylines</a></li>
+      <li><button class="tree blank"></button><a href="../Cleanup/HighlightOverlaps.html">Highlight Overlaps</a></li>
+      <li><button class="tree blank"></button><a href="../Cleanup/MarkNonTangent.html">Mark Non-Tangent Corners</a></li>
+      <li><button class="tree blank"></button><a href="../Cleanup/MarkLargeRadius.html">Mark Large Radius</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Autocleanup/Index.html">Autocleanup</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Autocleanup/CreateOuter.html">Create Outer Contour</a></li>
+      <li><button class="tree blank"></button><a href="../Autocleanup/FindInner.html">Find Inner</a></li>
+      <li><button class="tree blank"></button><a href="../Autocleanup/DeleteOverlays.html">Delete Overlays</a></li>
+      <li><button class="tree blank"></button><a href="../Autocleanup/AutoBendlines.html">Auto Bend Lines</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree open"></button>
+     <a href="Index.html">Layer</a>
+     <ul>
+      <li><button class="tree blank"></button><a class="active" href="LayerSetup.html">Layer Setup</a></li>
+     </ul>
+    </li>
+   </ul>
+  </li>
+  <li>
+   <button class="tree closed"></button>
+   <a href="../../MCP/Index.html">AI Assistant (MCP)</a>
+   <ul class="hide">
+    <li><button class="tree blank"></button><a href="../../MCP/General.html">General</a></li>
+    <li><button class="tree blank"></button><a href="../../MCP/Install.html">Install</a></li>
+    <li><button class="tree blank"></button><a href="../../MCP/Skills.html">Skills</a></li>
+   </ul>
+  </li>
+ </ul>
+</div>
+
+        </nav>
+        <div id="site-nav-right">
+            <nav id="site-crumb">
+ <div>
+  <button>
+   <img src="../../res/home.png">
+  </button>
+ </div>
+ <div>
+  <a href="../Index.html">Toolbar commands</a>
+ </div>
+ <div>/</div>
+ <div>
+  <a href="Index.html">Layer</a>
+ </div>
+ <div>/</div>
+ <div>
+  <a href="LayerSetup.html">Layer Setup</a>
+ </div>
+</nav>
+
+            <div id="site-crumb-below">
+                <div id="site-toc-left">
+                    <article id="article">
+                        <h1>Layer Setup</h1>
+<div id="preamble">
+<div class="sectionbody">
+<div class="paragraph">
+<p>The <strong>Layer Setup</strong> <span class="image"><img src="img/LayerSetup.png" alt="Layer Setup" width="16"></span> tool opens the <strong>Layers</strong> panel,
+where you create, organise and control the layers of your drawing. Layers group related
+entities, for example outlines, bend lines and dimensions, and give each group its own
+colour.</p>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_opening_the_sidebar">Opening the sidebar</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>The <strong>Layers</strong> panel is the top half of the <strong>sidebar</strong>, which docks on the right edge of
+the window. The lower half of the sidebar holds the
+<a href="../../MCP/General.html">Claude chat</a>; drag the splitter between the two to change their
+sizes.</p>
+</div>
+<div class="paragraph">
+<p>Open the sidebar with:</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p><span class="menuseq"><b class="menu">View</b>&#160;<b class="caret">&#8250;</b> <b class="menuitem">Sidebar</b></span> or <span class="keyseq"><kbd>Ctrl</kbd>+<kbd>L</kbd></span>. This menu item toggles the sidebar on and off;
+its check mark shows whether the sidebar is open.</p>
+</li>
+<li>
+<p>the <strong>Layer Setup</strong> toolbar button. It opens the sidebar (it does not close it).</p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>The panel is not a modal dialog, so you can leave it open while you work and see
+changes take effect in the drawing immediately. When you open another drawing, the
+panel switches to it automatically.</p>
+</div>
+<div class="imageblock">
+<div class="content">
+<img src="img/LayerPanel-screen.png" alt="Layers panel" width="300">
+</div>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_the_layer_rows">The layer rows</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>Each layer is shown as one row. The <strong>current</strong> layer, on which new geometry is drawn,
+is shown in bold. Click an item in a row to act on that layer:</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p><strong>Eye</strong> - freezes or thaws the layer. An open eye means the layer is visible. The
+current layer cannot be frozen.</p>
+</li>
+<li>
+<p><strong>Padlock</strong> - locks or unlocks the layer.</p>
+</li>
+<li>
+<p><strong>Name</strong> - makes the layer the current layer. A frozen layer must be thawed first.</p>
+</li>
+<li>
+<p><strong>Colour</strong> swatch - opens a dialog to change the layer&#8217;s name and colour.</p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>Right-click a row to open the layer menu (see below).</p>
+</div>
+<div class="sect2">
+<h3 id="_freeze_and_lock">Freeze and Lock</h3>
+<div class="ulist">
+<ul>
+<li>
+<p><strong>Freeze</strong> hides the layer in the drawing and makes its entities unselectable, so
+clicks and selection windows reach the geometry underneath. Use it to get noisy
+layers out of the way.</p>
+</li>
+<li>
+<p><strong>Lock</strong> keeps the layer visible but excludes its entities from every selection, so
+they cannot be moved, deleted or edited by accident. Use it to protect a layer you
+want to see but not change.</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_acting_on_all_layers_at_once">Acting on all layers at once</h3>
+<div class="paragraph">
+<p>The eye and padlock column headers are clickable too:</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p><strong>Header eye</strong> - shows or hides all unlocked layers at once. The current layer is
+never hidden.</p>
+</li>
+<li>
+<p><strong>Header padlock</strong> - inverts the lock of every layer: locked layers are unlocked and
+unlocked layers are locked.</p>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_the_buttons">The buttons</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>The buttons above the list hold the actions that are not tied to a row:</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p><strong>New</strong> - creates a new layer. Enter a name and choose a colour.</p>
+</li>
+<li>
+<p><strong>Delete</strong> - deletes the selected layer. Layer <strong>0</strong> and layers that still contain
+entities cannot be deleted.</p>
+</li>
+<li>
+<p><strong>Purge</strong> - deletes all unused (empty) layers in one step.</p>
+</li>
+<li>
+<p><strong>More</strong> - opens the layer menu for the selected row.</p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>Layer names must be unique and may contain only letters, digits, underscores (<code>_</code>) and
+hyphens (<code>-</code>), no spaces.</p>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_the_layer_menu">The layer menu</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>Right-click a layer row (or click <strong>More</strong>) to open a menu that acts on that layer:</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p><strong>Move selection here</strong> - moves the entities selected in the drawing onto this layer.</p>
+</li>
+<li>
+<p><strong>Select entities on this layer</strong> - selects every entity on the layer.</p>
+</li>
+<li>
+<p><strong>Move this layer&#8217;s entities to "0"</strong> - moves everything on the layer onto layer <strong>0</strong>.</p>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_finding_the_layer_of_an_entity">Finding the layer of an entity</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>With the <strong>Pick</strong> tool, click an entity in the drawing. Its layer row is highlighted in
+the panel, which is the quickest way to find out which layer an entity is on.</p>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_good_to_know">Good to know</h2>
+<div class="sectionbody">
+<div class="ulist">
+<ul>
+<li>
+<p>Freeze and lock are view settings, like the selection. They are not saved with the
+drawing and are not undone with <span class="keyseq"><kbd>Ctrl</kbd>+<kbd>Z</kbd></span>.</p>
+</li>
+<li>
+<p>Creating, deleting and purging layers, changing the current layer, changing a
+layer&#8217;s name or colour, and moving entities between layers can all be undone.</p>
+</li>
+<li>
+<p>Layer <strong>0</strong> cannot be renamed or deleted.</p>
+</li>
+<li>
+<p>Renaming or recolouring a layer keeps its frozen and locked state.</p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>On imported drawings a quick tidy-up is: freeze the layers you do not need, then remove
+dimensions, centre-mark crosshairs and stray text with
+<a href="../Select/SelectDimensions.html">Select Dimensions</a>,
+<a href="../Select/SelectHairCross.html">Select Hair Cross</a> and
+<a href="../Select/SelectText.html">Select Text</a>.</p>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_demonstration">Demonstration</h2>
+<div class="sectionbody">
+<div class="imageblock">
+<div class="content">
+<a class="image" href="img/Layers.mp4"><img src="img/Layers_preview.png" alt="Demo video" width="640"></a>
+</div>
+<div class="title">Figure 1. Demo video - click to play</div>
+</div>
+<div class="paragraph">
+<p><a href="img/Layers.mp4">Demo video</a></p>
+</div>
+</div>
+</div>
+
+                    </article>
+                </div>
+                <div id="site-toc-holder">
+                    <aside id="site-toc">
+ <h3>Contents</h3>
+ <ul>
+  <li level="1">
+   <a href="#_opening_the_sidebar">Opening the sidebar</a>
+  </li>
+  <li level="1">
+   <a href="#_the_layer_rows">The layer rows</a>
+  </li>
+  <li level="2">
+   <a href="#_freeze_and_lock">Freeze and Lock</a>
+  </li>
+  <li level="2">
+   <a href="#_acting_on_all_layers_at_once">Acting on all layers at once</a>
+  </li>
+  <li level="1">
+   <a href="#_the_buttons">The buttons</a>
+  </li>
+  <li level="1">
+   <a href="#_the_layer_menu">The layer menu</a>
+  </li>
+  <li level="1">
+   <a href="#_finding_the_layer_of_an_entity">Finding the layer of an entity</a>
+  </li>
+  <li level="1">
+   <a href="#_good_to_know">Good to know</a>
+  </li>
+  <li level="1">
+   <a href="#_demonstration">Demonstration</a>
+  </li>
+ </ul>
+</aside>
+
+                    <button id="toc-toggle" type="button" onclick="sTocToggle()" title="Show contents" aria-controls="site-toc" aria-expanded="false"><i class="fa fa-angle-double-left"></i></button>
+                </div>
+            </div>
+            <nav class="pagination">
+ <span class="prev"><a href="Index.html">Layer</a></span>
+ <span class="next"><a href="../../MCP/Index.html">AI Assistant (MCP)</a></span>
+</nav>
+
+        </div>
+        <div id="searchbox">
+          <input id="searchinput" type="search" placeholder="Search... (Key: F)" autocomplete="false" size="30" />
+          <ul id="results"></ul>
+        </div>
+    </div>
+    <footer id="site-footer">
+        <div class="left">
+            <p>&nbsp;&nbsp;Copyright &copy; 2025 TRUMPF Metamation. All rights reserved.</p>
+        </div>
+        <div class="middle"></div>
+        <div class="right">
+            <p>Compiled by Bento</p>
+            <img src="../../res/bento.png" />
+        </div>
+    </footer>
+    <script>
+        // The baseLevel is used to assign the search result pages.
+        var baseLevel = "../../res".replace("res", "");
+    </script>
+    <script src="https://unpkg.com/lunr/lunr.js"></script>
+    <script src="../../res/index.js"></script>
+    <script src="../../res/files.js"></script>
+    <script src="../../res/site.js"></script>
+
+    
+</body>
+</html>

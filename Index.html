@@ -1,0 +1,415 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="res/fonts/fonts.css">
+  <link rel="stylesheet" href="res/bento.css">
+  <link rel="stylesheet" href="res/site.css">
+  <link rel="stylesheet" href="res/tree.css">
+  <link rel="stylesheet" href="res/sibling.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  
+  <title>Welcome to Pix</title>
+</head>
+<body id="site-body" onload="sLoaded()">
+    <script>
+        // Restore the TOC panel state before first paint (default: collapsed).
+        try { if (localStorage.getItem("bento-toc") == "open") document.body.classList.add("toc-open"); } catch (e) { }
+    </script>
+    <header id="site-header">
+        <div id="header-logo"><img src="img/white-logo.png" width="103" height="34" /></div>
+        <div><p>Pix User Manual</p></div>
+    </header>
+    <div id="site-main">
+        <nav id="site-nav">
+            <div class="treesite">
+ <ul>
+  <li><button class="tree blank"></button><a class="active" href="Index.html">Welcome to Pix</a></li>
+  <li><button class="tree blank"></button><a href="Overview.html">Toolbar overview</a></li>
+  <li>
+   <button class="tree closed"></button>
+   <a href="Workflows/Index.html">Workflows</a>
+   <ul class="hide">
+    <li><button class="tree blank"></button><a href="Workflows/ExtractParts.html">Extract Parts</a></li>
+    <li><button class="tree blank"></button><a href="Workflows/CleanImport.html">Cleaning up an imported drawing</a></li>
+    <li><button class="tree blank"></button><a href="Workflows/AutocleanupOverview.html">Autocleanup at a Glance</a></li>
+    <li><button class="tree blank"></button><a href="Workflows/Technology.html">Annotate Technology</a></li>
+    <li><button class="tree blank"></button><a href="Workflows/Layers.html">Layers at a Glance</a></li>
+    <li><button class="tree blank"></button><a href="Workflows/ConstructionLines.html">Construction Lines at a Glance</a></li>
+    <li><button class="tree blank"></button><a href="Workflows/SheetMetalOverview.html">Sheet Metal at a Glance</a></li>
+   </ul>
+  </li>
+  <li>
+   <button class="tree closed"></button>
+   <a href="Menus/Index.html">Menus</a>
+   <ul class="hide">
+    <li><button class="tree blank"></button><a href="Menus/File.html">File Menu</a></li>
+    <li><button class="tree blank"></button><a href="Menus/Edit.html">Edit Menu</a></li>
+    <li><button class="tree blank"></button><a href="Menus/View.html">View Menu</a></li>
+    <li><button class="tree blank"></button><a href="Menus/Part.html">Part Menu</a></li>
+   </ul>
+  </li>
+  <li>
+   <button class="tree closed"></button>
+   <a href="Commands/Index.html">Toolbar commands</a>
+   <ul class="hide">
+    <li>
+     <button class="tree closed"></button>
+     <a href="Commands/Select/Index.html">Select</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="Commands/Select/Pick.html">Pick</a></li>
+      <li><button class="tree blank"></button><a href="Commands/Select/Info.html">Info</a></li>
+      <li><button class="tree blank"></button><a href="Commands/Select/Measure.html">Measure</a></li>
+      <li><button class="tree blank"></button><a href="Commands/Select/SelectText.html">Select Text</a></li>
+      <li><button class="tree blank"></button><a href="Commands/Select/SelectTriangle.html">Select Triangle</a></li>
+      <li><button class="tree blank"></button><a href="Commands/Select/SelectOuterContour.html">Select Outer Contour</a></li>
+      <li><button class="tree blank"></button><a href="Commands/Select/SelectPolylines.html">Select Polylines</a></li>
+      <li><button class="tree blank"></button><a href="Commands/Select/SelectDimensions.html">Select Dimensions</a></li>
+      <li><button class="tree blank"></button><a href="Commands/Select/SelectHairCross.html">Select Hair Cross</a></li>
+      <li><button class="tree blank"></button><a href="Commands/Select/SelectConcentricCircle.html">Select Outer Concentric Circle</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="Commands/Line/Index.html">Line</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="Commands/Line/Line.html">Line</a></li>
+      <li><button class="tree blank"></button><a href="Commands/Line/Lines.html">Polyline</a></li>
+      <li><button class="tree blank"></button><a href="Commands/Line/LineParallel.html">Parallel line</a></li>
+      <li><button class="tree blank"></button><a href="Commands/Line/LinePerp.html">Perpendicular line</a></li>
+      <li><button class="tree blank"></button><a href="Commands/Line/Arc.html">Arc</a></li>
+      <li><button class="tree blank"></button><a href="Commands/Line/Arc2P.html">2-Point arc</a></li>
+      <li><button class="tree blank"></button><a href="Commands/Line/Arc3P.html">3-Point arc</a></li>
+      <li><button class="tree blank"></button><a href="Commands/Line/ArcTangent.html">Tangent-Point arc</a></li>
+      <li><button class="tree blank"></button><a href="Commands/Line/Point.html">Point</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="Commands/Polyline/Index.html">Polyline</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="Commands/Polyline/Circle.html">Circle</a></li>
+      <li><button class="tree blank"></button><a href="Commands/Polyline/Circle2P.html">2-Point circle</a></li>
+      <li><button class="tree blank"></button><a href="Commands/Polyline/Circle3P.html">3-Point circle</a></li>
+      <li><button class="tree blank"></button><a href="Commands/Polyline/Rect.html">Rectangle</a></li>
+      <li><button class="tree blank"></button><a href="Commands/Polyline/RectCenter.html">Center-Point rectangle</a></li>
+      <li><button class="tree blank"></button><a href="Commands/Polyline/PolyInscribe.html">Inscribed polygon</a></li>
+      <li><button class="tree blank"></button><a href="Commands/Polyline/PolyCircumscribe.html">Circumscribed polygon</a></li>
+      <li><button class="tree blank"></button><a href="Commands/Polyline/PolyEdge.html">Edge polygon</a></li>
+      <li><button class="tree blank"></button><a href="Commands/Polyline/ExplodePolyline.html">Explode Polyline</a></li>
+      <li><button class="tree blank"></button><a href="Commands/Polyline/JoinPolylines.html">Join Polylines</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="Commands/Corner/Index.html">Corner</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="Commands/Corner/Fillet.html">Fillet</a></li>
+      <li><button class="tree blank"></button><a href="Commands/Corner/Chamfer.html">Chamfer</a></li>
+      <li><button class="tree blank"></button><a href="Commands/Corner/InFillet.html">Inside fillet</a></li>
+      <li><button class="tree blank"></button><a href="Commands/Corner/CornerStep.html">Corner step</a></li>
+      <li><button class="tree blank"></button><a href="Commands/Corner/EdgeRecess.html">Edge recess</a></li>
+      <li><button class="tree blank"></button><a href="Commands/Corner/EdgeU.html">Edge U-Cut</a></li>
+      <li><button class="tree blank"></button><a href="Commands/Corner/EdgeV.html">Edge V-Cut</a></li>
+      <li><button class="tree blank"></button><a href="Commands/Corner/KeySlot.html">Key slot</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="Commands/Extend/Index.html">Extend</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="Commands/Extend/Trim.html">Trim</a></li>
+      <li><button class="tree blank"></button><a href="Commands/Extend/Extend.html">Extend</a></li>
+      <li><button class="tree blank"></button><a href="Commands/Extend/Divide.html">Divide</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="Commands/Construction/Index.html">Construction</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="Commands/Construction/ShiftOrigin.html">Shift Origin</a></li>
+      <li><button class="tree blank"></button><a href="Commands/Construction/ConsLine.html">Construction Line</a></li>
+      <li><button class="tree blank"></button><a href="Commands/Construction/ConsHorz.html">Horizontal Construction Line</a></li>
+      <li><button class="tree blank"></button><a href="Commands/Construction/ConsVert.html">Vertical Construction Line</a></li>
+      <li><button class="tree blank"></button><a href="Commands/Construction/ConsParallel.html">Parallel construction line</a></li>
+      <li><button class="tree blank"></button><a href="Commands/Construction/ConsCircle.html">Construction Circle</a></li>
+      <li><button class="tree blank"></button><a href="Commands/Construction/ConsText.html">Helper Text</a></li>
+      <li><button class="tree blank"></button><a href="Commands/Construction/ConsDel.html">Delete construction lines</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="Commands/Modify/Index.html">Modify</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="Commands/Modify/Move.html">Move</a></li>
+      <li><button class="tree blank"></button><a href="Commands/Modify/Rotate.html">Rotate</a></li>
+      <li><button class="tree blank"></button><a href="Commands/Modify/Scale.html">Scale</a></li>
+      <li><button class="tree blank"></button><a href="Commands/Modify/Mirror.html">Mirror</a></li>
+      <li><button class="tree blank"></button><a href="Commands/Modify/RectArray.html">Rectangular array</a></li>
+      <li><button class="tree blank"></button><a href="Commands/Modify/PolarArray.html">Polar array</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="Commands/Dimension/Index.html">Dimension</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="Commands/Dimension/Dim2P.html">Linear Dimension</a></li>
+      <li><button class="tree blank"></button><a href="Commands/Dimension/DimBaseline.html">Baseline Dimension</a></li>
+      <li><button class="tree blank"></button><a href="Commands/Dimension/DimContinue.html">Continue Dimension</a></li>
+      <li><button class="tree blank"></button><a href="Commands/Dimension/DimAngle.html">Angle Dimension</a></li>
+      <li><button class="tree blank"></button><a href="Commands/Dimension/DimAngle3P.html">3-Point Angle Dimension</a></li>
+      <li><button class="tree blank"></button><a href="Commands/Dimension/DimRadius.html">Radius Dimension</a></li>
+      <li><button class="tree blank"></button><a href="Commands/Dimension/DimDiameter.html">Diameter Dimension</a></li>
+      <li><button class="tree blank"></button><a href="Commands/Dimension/DimCallout.html">Callout Dimension</a></li>
+      <li><button class="tree blank"></button><a href="Commands/Dimension/DimSegment.html">Segment Dimension</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="Commands/Shapes/Index.html">Shapes</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="Commands/Shapes/ParametricDucts.html">Parametric Duct</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="Commands/Bend/Index.html">Bend</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="Commands/Bend/EditBend.html">Bend</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="Commands/SheetMetal/Index.html">Sheet Metal</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="Commands/SheetMetal/BendHelper.html">Bend Helper</a></li>
+      <li><button class="tree blank"></button><a href="Commands/SheetMetal/SupportTriangle.html">Support triangle</a></li>
+      <li><button class="tree blank"></button><a href="Commands/SheetMetal/CreateSymmetrical.html">Create Symmetrical</a></li>
+      <li><button class="tree blank"></button><a href="Commands/SheetMetal/Voronoi.html">Voronoi Perforation</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="Commands/Cleanup/Index.html">Cleanup</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="Commands/Cleanup/Join.html">Join</a></li>
+      <li><button class="tree blank"></button><a href="Commands/Cleanup/Decurve.html">Decurve</a></li>
+      <li><button class="tree blank"></button><a href="Commands/Cleanup/RemoveSmallSegs.html">Remove Small Segments</a></li>
+      <li><button class="tree blank"></button><a href="Commands/Cleanup/MarkOpenPlines.html">Mark Open Polylines</a></li>
+      <li><button class="tree blank"></button><a href="Commands/Cleanup/HighlightOverlaps.html">Highlight Overlaps</a></li>
+      <li><button class="tree blank"></button><a href="Commands/Cleanup/MarkNonTangent.html">Mark Non-Tangent Corners</a></li>
+      <li><button class="tree blank"></button><a href="Commands/Cleanup/MarkLargeRadius.html">Mark Large Radius</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="Commands/Autocleanup/Index.html">Autocleanup</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="Commands/Autocleanup/CreateOuter.html">Create Outer Contour</a></li>
+      <li><button class="tree blank"></button><a href="Commands/Autocleanup/FindInner.html">Find Inner</a></li>
+      <li><button class="tree blank"></button><a href="Commands/Autocleanup/DeleteOverlays.html">Delete Overlays</a></li>
+      <li><button class="tree blank"></button><a href="Commands/Autocleanup/AutoBendlines.html">Auto Bend Lines</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="Commands/Layer/Index.html">Layer</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="Commands/Layer/LayerSetup.html">Layer Setup</a></li>
+     </ul>
+    </li>
+   </ul>
+  </li>
+  <li>
+   <button class="tree closed"></button>
+   <a href="MCP/Index.html">AI Assistant (MCP)</a>
+   <ul class="hide">
+    <li><button class="tree blank"></button><a href="MCP/General.html">General</a></li>
+    <li><button class="tree blank"></button><a href="MCP/Install.html">Install</a></li>
+    <li><button class="tree blank"></button><a href="MCP/Skills.html">Skills</a></li>
+   </ul>
+  </li>
+ </ul>
+</div>
+
+        </nav>
+        <div id="site-nav-right">
+            <nav id="site-crumb">
+ <div>
+  <button>
+   <img src="res/home.png">
+  </button>
+ </div>
+ <div>
+  <a href="Index.html">Welcome to Pix</a>
+ </div>
+</nav>
+
+            <div id="site-crumb-below">
+                <div id="site-toc-left">
+                    <article id="article">
+                        <h1>Welcome to Pix</h1>
+<div id="preamble">
+<div class="sectionbody">
+<div class="imageblock right">
+<div class="content">
+<img src="img/logo.png" alt="Logo" width="150">
+</div>
+</div>
+<div class="paragraph">
+<p>This is an experimental version of PIX for evaluation purposes. - Not for sale -</p>
+</div>
+<div class="imageblock">
+<div class="content">
+<a class="image" href="img/PIXintroexplanation.mp4"><img src="img/PIXintroexplanation_preview.png" alt="Introduction video" width="640"></a>
+</div>
+<div class="title">Figure 1. Introduction video - click to play</div>
+</div>
+<div class="paragraph">
+<p><a href="img/PIXintroexplanation.mp4">Introduction video</a></p>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_how_this_manual_is_organised">How this manual is organised</h2>
+<div class="sectionbody">
+<div class="ulist">
+<ul>
+<li>
+<p><a href="Installation.html">Installation</a> - installing Pix.</p>
+</li>
+<li>
+<p><a href="Overview.html">Toolbar overview</a> - every toolbar command at a glance.</p>
+</li>
+<li>
+<p><a href="Menus/Index.html">Menus</a> - the File, Edit, View and Part menus.</p>
+</li>
+<li>
+<p><a href="Commands/Index.html">Toolbar commands</a> - one chapter per toolbar section.</p>
+</li>
+<li>
+<p><a href="Workflows/Index.html">Workflows</a> - step-by-step guides that combine several tools.</p>
+</li>
+<li>
+<p><a href="MCP/Index.html">AI assistant (MCP)</a> - operating Pix with Claude.</p>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_turning_customer_data_into_clean_parts">Turning customer data into clean parts</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>Several tools each remove a recurring, time-consuming step when turning real
+customer DXF/DWG data into a clean, production-ready sheet-metal part:</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p><a href="Workflows/ExtractParts.html">Extract Parts</a> - lift a single part out of a
+multi-part quote or nest and rebuild it as one clean, closed contour.</p>
+</li>
+<li>
+<p><a href="Commands/Autocleanup/CreateOuter.html">Create Outer Contour</a> - break up circles,
+polygons and loose segments and trace the outer boundary into one closed contour
+automatically.</p>
+</li>
+<li>
+<p><a href="Commands/Autocleanup/FindInner.html">Find Inner</a> - click inside a contour (a letter
+or an inner cut-out) and connect all of its elements into one closed polyline.</p>
+</li>
+<li>
+<p><a href="Commands/Autocleanup/DeleteOverlays.html">Delete Overlays</a> - every double-drawn
+line is marked in red-brown on open and removed on demand, with an adjustable
+tolerance.</p>
+</li>
+<li>
+<p><a href="Commands/Layer/LayerSetup.html">Layers</a> - identify a layer by clicking an element,
+toggle and lock layers; <a href="Commands/Select/SelectDimensions.html">Select Dimensions</a>
+and <a href="Commands/Select/SelectHairCross.html">Select Hair Cross</a> remove dimensions and
+centre-mark crosshairs.</p>
+</li>
+<li>
+<p><a href="Workflows/Technology.html">Annotate Technology</a> - carry bend and laser technology
+across the import/export boundary.</p>
+</li>
+<li>
+<p><a href="Commands/SheetMetal/BendHelper.html">Bend Helper</a> - prototype a bend without a
+press brake by perforating the bend line.</p>
+</li>
+<li>
+<p><a href="Menus/Part.html">DXF Units</a> - force a consistent unit conversion when a DXF&#8217;s unit
+metadata is wrong or inconsistent.</p>
+</li>
+<li>
+<p><a href="Commands/Shapes/ParametricDucts.html">Parametric Ducts</a> - generate sheet-metal duct
+and fitting flat patterns from a parametric shape catalogue.</p>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_ai_assistant">AI assistant</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>Pix can be operated by Claude through its built-in <a href="MCP/Index.html">MCP server</a> -
+from the chat in the sidebar or from an external Claude Code session.</p>
+</div>
+</div>
+</div>
+
+                    </article>
+                </div>
+                <div id="site-toc-holder">
+                    <aside id="site-toc">
+ <h3>Contents</h3>
+ <ul>
+  <li level="1">
+   <a href="#_how_this_manual_is_organised">How this manual is organised</a>
+  </li>
+  <li level="1">
+   <a href="#_turning_customer_data_into_clean_parts">Turning customer data into clean parts</a>
+  </li>
+  <li level="1">
+   <a href="#_ai_assistant">AI assistant</a>
+  </li>
+ </ul>
+</aside>
+
+                    <button id="toc-toggle" type="button" onclick="sTocToggle()" title="Show contents" aria-controls="site-toc" aria-expanded="false"><i class="fa fa-angle-double-left"></i></button>
+                </div>
+            </div>
+            <nav class="pagination">
+ <span class="next"><a href="Overview.html">Toolbar overview</a></span>
+</nav>
+
+        </div>
+        <div id="searchbox">
+          <input id="searchinput" type="search" placeholder="Search... (Key: F)" autocomplete="false" size="30" />
+          <ul id="results"></ul>
+        </div>
+    </div>
+    <footer id="site-footer">
+        <div class="left">
+            <p>&nbsp;&nbsp;Copyright &copy; 2025 TRUMPF Metamation. All rights reserved.</p>
+        </div>
+        <div class="middle"></div>
+        <div class="right">
+            <p>Compiled 2026.12.06 by Bento 59</p>
+            <img src="res/bento.png" />
+        </div>
+    </footer>
+    <script>
+        // The baseLevel is used to assign the search result pages.
+        var baseLevel = "res".replace("res", "");
+    </script>
+    <script src="https://unpkg.com/lunr/lunr.js"></script>
+    <script src="res/index.js"></script>
+    <script src="res/files.js"></script>
+    <script src="res/site.js"></script>
+
+    
+</body>
+</html>

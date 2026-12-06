@@ -1,0 +1,558 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="../res/fonts/fonts.css">
+  <link rel="stylesheet" href="../res/bento.css">
+  <link rel="stylesheet" href="../res/site.css">
+  <link rel="stylesheet" href="../res/tree.css">
+  <link rel="stylesheet" href="../res/sibling.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  
+  <title>File Menu</title>
+</head>
+<body id="site-body" onload="sLoaded()">
+    <script>
+        // Restore the TOC panel state before first paint (default: collapsed).
+        try { if (localStorage.getItem("bento-toc") == "open") document.body.classList.add("toc-open"); } catch (e) { }
+    </script>
+    <header id="site-header">
+        <div id="header-logo"><img src="../img/white-logo.png" width="103" height="34" /></div>
+        <div><p>Pix User Manual</p></div>
+    </header>
+    <div id="site-main">
+        <nav id="site-nav">
+            <div class="treesite">
+ <ul>
+  <li><button class="tree blank"></button><a href="../Index.html">Welcome to Pix</a></li>
+  <li><button class="tree blank"></button><a href="../Overview.html">Toolbar overview</a></li>
+  <li>
+   <button class="tree closed"></button>
+   <a href="../Workflows/Index.html">Workflows</a>
+   <ul class="hide">
+    <li><button class="tree blank"></button><a href="../Workflows/ExtractParts.html">Extract Parts</a></li>
+    <li><button class="tree blank"></button><a href="../Workflows/CleanImport.html">Cleaning up an imported drawing</a></li>
+    <li><button class="tree blank"></button><a href="../Workflows/AutocleanupOverview.html">Autocleanup at a Glance</a></li>
+    <li><button class="tree blank"></button><a href="../Workflows/Technology.html">Annotate Technology</a></li>
+    <li><button class="tree blank"></button><a href="../Workflows/Layers.html">Layers at a Glance</a></li>
+    <li><button class="tree blank"></button><a href="../Workflows/ConstructionLines.html">Construction Lines at a Glance</a></li>
+    <li><button class="tree blank"></button><a href="../Workflows/SheetMetalOverview.html">Sheet Metal at a Glance</a></li>
+   </ul>
+  </li>
+  <li>
+   <button class="tree open"></button>
+   <a href="Index.html">Menus</a>
+   <ul>
+    <li><button class="tree blank"></button><a class="active" href="File.html">File Menu</a></li>
+    <li><button class="tree blank"></button><a href="Edit.html">Edit Menu</a></li>
+    <li><button class="tree blank"></button><a href="View.html">View Menu</a></li>
+    <li><button class="tree blank"></button><a href="Part.html">Part Menu</a></li>
+   </ul>
+  </li>
+  <li>
+   <button class="tree closed"></button>
+   <a href="../Commands/Index.html">Toolbar commands</a>
+   <ul class="hide">
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Commands/Select/Index.html">Select</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Commands/Select/Pick.html">Pick</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Select/Info.html">Info</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Select/Measure.html">Measure</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Select/SelectText.html">Select Text</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Select/SelectTriangle.html">Select Triangle</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Select/SelectOuterContour.html">Select Outer Contour</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Select/SelectPolylines.html">Select Polylines</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Select/SelectDimensions.html">Select Dimensions</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Select/SelectHairCross.html">Select Hair Cross</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Select/SelectConcentricCircle.html">Select Outer Concentric Circle</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Commands/Line/Index.html">Line</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Commands/Line/Line.html">Line</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Line/Lines.html">Polyline</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Line/LineParallel.html">Parallel line</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Line/LinePerp.html">Perpendicular line</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Line/Arc.html">Arc</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Line/Arc2P.html">2-Point arc</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Line/Arc3P.html">3-Point arc</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Line/ArcTangent.html">Tangent-Point arc</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Line/Point.html">Point</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Commands/Polyline/Index.html">Polyline</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Commands/Polyline/Circle.html">Circle</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Polyline/Circle2P.html">2-Point circle</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Polyline/Circle3P.html">3-Point circle</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Polyline/Rect.html">Rectangle</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Polyline/RectCenter.html">Center-Point rectangle</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Polyline/PolyInscribe.html">Inscribed polygon</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Polyline/PolyCircumscribe.html">Circumscribed polygon</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Polyline/PolyEdge.html">Edge polygon</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Polyline/ExplodePolyline.html">Explode Polyline</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Polyline/JoinPolylines.html">Join Polylines</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Commands/Corner/Index.html">Corner</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Commands/Corner/Fillet.html">Fillet</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Corner/Chamfer.html">Chamfer</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Corner/InFillet.html">Inside fillet</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Corner/CornerStep.html">Corner step</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Corner/EdgeRecess.html">Edge recess</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Corner/EdgeU.html">Edge U-Cut</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Corner/EdgeV.html">Edge V-Cut</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Corner/KeySlot.html">Key slot</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Commands/Extend/Index.html">Extend</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Commands/Extend/Trim.html">Trim</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Extend/Extend.html">Extend</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Extend/Divide.html">Divide</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Commands/Construction/Index.html">Construction</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Commands/Construction/ShiftOrigin.html">Shift Origin</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Construction/ConsLine.html">Construction Line</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Construction/ConsHorz.html">Horizontal Construction Line</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Construction/ConsVert.html">Vertical Construction Line</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Construction/ConsParallel.html">Parallel construction line</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Construction/ConsCircle.html">Construction Circle</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Construction/ConsText.html">Helper Text</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Construction/ConsDel.html">Delete construction lines</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Commands/Modify/Index.html">Modify</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Commands/Modify/Move.html">Move</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Modify/Rotate.html">Rotate</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Modify/Scale.html">Scale</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Modify/Mirror.html">Mirror</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Modify/RectArray.html">Rectangular array</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Modify/PolarArray.html">Polar array</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Commands/Dimension/Index.html">Dimension</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Commands/Dimension/Dim2P.html">Linear Dimension</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Dimension/DimBaseline.html">Baseline Dimension</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Dimension/DimContinue.html">Continue Dimension</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Dimension/DimAngle.html">Angle Dimension</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Dimension/DimAngle3P.html">3-Point Angle Dimension</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Dimension/DimRadius.html">Radius Dimension</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Dimension/DimDiameter.html">Diameter Dimension</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Dimension/DimCallout.html">Callout Dimension</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Dimension/DimSegment.html">Segment Dimension</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Commands/Shapes/Index.html">Shapes</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Commands/Shapes/ParametricDucts.html">Parametric Duct</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Commands/Bend/Index.html">Bend</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Commands/Bend/EditBend.html">Bend</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Commands/SheetMetal/Index.html">Sheet Metal</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Commands/SheetMetal/BendHelper.html">Bend Helper</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/SheetMetal/SupportTriangle.html">Support triangle</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/SheetMetal/CreateSymmetrical.html">Create Symmetrical</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/SheetMetal/Voronoi.html">Voronoi Perforation</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Commands/Cleanup/Index.html">Cleanup</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Commands/Cleanup/Join.html">Join</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Cleanup/Decurve.html">Decurve</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Cleanup/RemoveSmallSegs.html">Remove Small Segments</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Cleanup/MarkOpenPlines.html">Mark Open Polylines</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Cleanup/HighlightOverlaps.html">Highlight Overlaps</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Cleanup/MarkNonTangent.html">Mark Non-Tangent Corners</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Cleanup/MarkLargeRadius.html">Mark Large Radius</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Commands/Autocleanup/Index.html">Autocleanup</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Commands/Autocleanup/CreateOuter.html">Create Outer Contour</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Autocleanup/FindInner.html">Find Inner</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Autocleanup/DeleteOverlays.html">Delete Overlays</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Autocleanup/AutoBendlines.html">Auto Bend Lines</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Commands/Layer/Index.html">Layer</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Commands/Layer/LayerSetup.html">Layer Setup</a></li>
+     </ul>
+    </li>
+   </ul>
+  </li>
+  <li>
+   <button class="tree closed"></button>
+   <a href="../MCP/Index.html">AI Assistant (MCP)</a>
+   <ul class="hide">
+    <li><button class="tree blank"></button><a href="../MCP/General.html">General</a></li>
+    <li><button class="tree blank"></button><a href="../MCP/Install.html">Install</a></li>
+    <li><button class="tree blank"></button><a href="../MCP/Skills.html">Skills</a></li>
+   </ul>
+  </li>
+ </ul>
+</div>
+
+        </nav>
+        <div id="site-nav-right">
+            <nav id="site-crumb">
+ <div>
+  <button>
+   <img src="../res/home.png">
+  </button>
+ </div>
+ <div>
+  <a href="Index.html">Menus</a>
+ </div>
+ <div>/</div>
+ <div>
+  <a href="File.html">File Menu</a>
+ </div>
+</nav>
+
+            <div id="site-crumb-below">
+                <div id="site-toc-left">
+                    <article id="article">
+                        <h1>File Menu</h1>
+<div id="preamble">
+<div class="sectionbody">
+<div class="paragraph">
+<p>The <strong>File</strong> menu creates, opens and saves drawings, exports a text dump of the drawing
+for analysis, and exits Pix.</p>
+</div>
+<table class="tableblock frame-all grid-all stretch">
+<colgroup>
+<col style="width: 28.5714%;">
+<col style="width: 14.2857%;">
+<col style="width: 57.1429%;">
+</colgroup>
+<thead>
+<tr>
+<th class="tableblock halign-left valign-top">Command</th>
+<th class="tableblock halign-left valign-top">Shortcut</th>
+<th class="tableblock halign-left valign-top">Action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><span class="menuseq"><b class="menu">File</b>&#160;<b class="caret">&#8250;</b> <b class="menuitem">New</b></span></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><span class="keyseq"><kbd>Ctrl</kbd>+<kbd>N</kbd></span></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Starts a new, empty drawing.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><span class="menuseq"><b class="menu">File</b>&#160;<b class="caret">&#8250;</b> <b class="menuitem">Open&#8230;&#8203;</b></span></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><span class="keyseq"><kbd>Ctrl</kbd>+<kbd>O</kbd></span></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Opens a drawing file.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><span class="menuseq"><b class="menu">File</b>&#160;<b class="caret">&#8250;</b> <b class="menuitem">Save</b></span></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><span class="keyseq"><kbd>Ctrl</kbd>+<kbd>S</kbd></span></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Saves the drawing to its current file.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><span class="menuseq"><b class="menu">File</b>&#160;<b class="caret">&#8250;</b> <b class="menuitem">Save As&#8230;&#8203;</b></span></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><span class="keyseq"><kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>S</kbd></span></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Saves the drawing under a new name or format.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><span class="menuseq"><b class="menu">File</b>&#160;<b class="caret">&#8250;</b> <b class="menuitem">Save Selected As&#8230;&#8203;</b></span></p></td>
+<td class="tableblock halign-left valign-top"></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Saves only the selected elements to a new file.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><span class="menuseq"><b class="menu">File</b>&#160;<b class="caret">&#8250;</b> <b class="menuitem">Export TecDump&#8230;&#8203;</b></span></p></td>
+<td class="tableblock halign-left valign-top"></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Writes a text report of the drawing for analysis.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><span class="menuseq"><b class="menu">File</b>&#160;<b class="caret">&#8250;</b> <b class="menuitem">Exit</b></span></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><span class="keyseq"><kbd>Alt</kbd>+<kbd>F4</kbd></span></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Closes Pix.</p></td>
+</tr>
+</tbody>
+</table>
+<div class="paragraph">
+<p>If the current drawing has unsaved changes, <strong>New</strong>, <strong>Open</strong> and <strong>Exit</strong> first ask
+whether to save it. Choose <strong>Yes</strong> to save, <strong>No</strong> to discard the changes, or <strong>Cancel</strong>
+to stay in the current drawing.</p>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_new">New</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p><span class="menuseq"><b class="menu">File</b>&#160;<b class="caret">&#8250;</b> <b class="menuitem">New</b></span> replaces the current drawing with an empty one containing only the
+default layer "0". The window title shows <strong>Untitled</strong> until the drawing is saved.</p>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_open">Open</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p><span class="menuseq"><b class="menu">File</b>&#160;<b class="caret">&#8250;</b> <b class="menuitem">Open&#8230;&#8203;</b></span> shows a file dialog for the supported drawing formats:</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p><strong>DXF</strong> (<code>.dxf</code>)</p>
+</li>
+<li>
+<p><strong>GEO</strong> (<code>.geo</code>)</p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>You can also drag a DXF or GEO file from Windows Explorer onto the Pix window, or
+reopen one of the last nine files from the recent-files list at the bottom of the
+<strong>File</strong> menu.</p>
+</div>
+<div class="paragraph">
+<p>The window title shows the file name and, if the file carries it, the material and
+thickness. Material and thickness can be changed with
+<a href="Part.html">Part &gt; Material Info</a>.</p>
+</div>
+<div class="paragraph">
+<p>DXF files are scaled to millimetres from the unit information in the file. If a
+drawing comes in at the wrong size, override the units with
+<a href="Part.html">Part &gt; DXF Units</a>.</p>
+</div>
+<div class="sect2">
+<h3 id="_tidy_up_on_load">Tidy-up on load</h3>
+<div class="paragraph">
+<p>Every drawing is prepared automatically while it is loaded, so that it can be
+edited straight away:</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p><strong>Blocks are exploded.</strong> Block references (inserts), including nested ones, are
+replaced by the elements they contain, and touching pieces are joined again.</p>
+</li>
+<li>
+<p><strong>Unusable elements are removed.</strong> Polylines of zero length or of unbounded size
+are dropped. A closed polyline that is really just one straight line becomes a
+plain line.</p>
+</li>
+<li>
+<p><strong>Empty layers and unused blocks are purged.</strong> Layer "0" always exists.</p>
+</li>
+<li>
+<p><strong>Bend lines are moved to the "BendLines" layer</strong>, whatever layer the file put them on.</p>
+</li>
+<li>
+<p>A leftover <strong>"Overlay"</strong> layer from older Pix versions is removed and its elements
+are moved back to layer "0". Overlapping (double-drawn) geometry is now
+highlighted live instead - see <a href="../Commands/Autocleanup/DeleteOverlays.html">Delete Overlays</a>.</p>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_save_and_save_as">Save and Save As</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p><span class="menuseq"><b class="menu">File</b>&#160;<b class="caret">&#8250;</b> <b class="menuitem">Save</b></span> (<span class="keyseq"><kbd>Ctrl</kbd>+<kbd>S</kbd></span>) writes the drawing back to the file it was opened
+from. For a new drawing it behaves like <strong>Save As</strong>.</p>
+</div>
+<div class="paragraph">
+<p><span class="menuseq"><b class="menu">File</b>&#160;<b class="caret">&#8250;</b> <b class="menuitem">Save As&#8230;&#8203;</b></span> (<span class="keyseq"><kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>S</kbd></span>) asks for a file name and format (DXF or
+GEO). The format is chosen by the file extension. After saving, Pix continues
+working with the new file.</p>
+</div>
+<div class="paragraph">
+<p>Before saving, Pix needs the part&#8217;s material and thickness. If the drawing does not
+have them yet, the <strong>Material Info</strong> dialog opens first (see <a href="Part.html">Part menu</a>);
+cancelling it cancels the save. Material and thickness are written into the file.</p>
+</div>
+<div class="paragraph">
+<p>GEO files cannot hold splines. If the drawing contains splines and you save as GEO,
+Pix warns you and asks whether to proceed.</p>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_save_selected_as">Save Selected As</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p><span class="menuseq"><b class="menu">File</b>&#160;<b class="caret">&#8250;</b> <b class="menuitem">Save Selected As&#8230;&#8203;</b></span> writes <strong>only the currently selected elements</strong> to a new
+file. The layers they are on are kept. The current drawing is not changed and stays
+open, so you can extract several parts from one large drawing one after another.</p>
+</div>
+<div class="paragraph">
+<p>If nothing is selected, the command does nothing.</p>
+</div>
+<div class="paragraph">
+<p>This is the key step of the <a href="../Workflows/ExtractParts.html">Extract Parts</a> workflow.</p>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_export_tecdump">Export TecDump</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p><span class="menuseq"><b class="menu">File</b>&#160;<b class="caret">&#8250;</b> <b class="menuitem">Export TecDump&#8230;&#8203;</b></span> writes a plain-text technical report of the drawing,
+intended to be read by an analysis tool or an AI agent such as Claude. It does not
+change the drawing.</p>
+</div>
+<div class="paragraph">
+<p>A save dialog suggests the name <code>&lt;drawing&gt;.tecdump.txt</code>. After the file is written,
+a message shows its location.</p>
+</div>
+<div class="paragraph">
+<p>The report contains:</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>A <strong>summary</strong>: file name, material and thickness, overall size, layers and the number
+of elements of each type.</p>
+</li>
+<li>
+<p>The <strong>highlighted elements</strong>: every selected element with all of its vertex
+coordinates. Select the elements you want to discuss before exporting.</p>
+</li>
+<li>
+<p><strong>All elements</strong>: one line per element with its type, layer, size and key values.
+Bend lines show their angle and each of their segments.</p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>Every element gets a short label such as <code>P1</code> (polyline), <code>T2</code> (text) or <code>B3</code> (bend
+line), so you can refer to it when discussing the drawing.</p>
+</div>
+<div class="admonitionblock tip">
+<table>
+<tr>
+<td class="icon">
+<div class="title">Tip</div>
+</td>
+<td class="content">
+You do not need to export the dump by hand when using the built-in chat. In the
+<a href="../MCP/General.html">Claude chat</a>, tick <strong>Attach selection (TecDump)</strong> and the dump is
+created and passed to Claude with every message.
+</td>
+</tr>
+</table>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_exit">Exit</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p><span class="menuseq"><b class="menu">File</b>&#160;<b class="caret">&#8250;</b> <b class="menuitem">Exit</b></span> (<span class="keyseq"><kbd>Alt</kbd>+<kbd>F4</kbd></span>) closes Pix, asking first whether to save unsaved
+changes.</p>
+</div>
+</div>
+</div>
+
+                    </article>
+                </div>
+                <div id="site-toc-holder">
+                    <aside id="site-toc">
+ <h3>Contents</h3>
+ <ul>
+  <li level="1">
+   <a href="#_new">New</a>
+  </li>
+  <li level="1">
+   <a href="#_open">Open</a>
+  </li>
+  <li level="2">
+   <a href="#_tidy_up_on_load">Tidy-up on load</a>
+  </li>
+  <li level="1">
+   <a href="#_save_and_save_as">Save and Save As</a>
+  </li>
+  <li level="1">
+   <a href="#_save_selected_as">Save Selected As</a>
+  </li>
+  <li level="1">
+   <a href="#_export_tecdump">Export TecDump</a>
+  </li>
+  <li level="1">
+   <a href="#_exit">Exit</a>
+  </li>
+ </ul>
+</aside>
+
+                    <button id="toc-toggle" type="button" onclick="sTocToggle()" title="Show contents" aria-controls="site-toc" aria-expanded="false"><i class="fa fa-angle-double-left"></i></button>
+                </div>
+            </div>
+            <nav class="pagination">
+ <span class="prev"><a href="Index.html">Menus</a></span>
+ <span class="next"><a href="Edit.html">Edit Menu</a></span>
+</nav>
+
+        </div>
+        <div id="searchbox">
+          <input id="searchinput" type="search" placeholder="Search... (Key: F)" autocomplete="false" size="30" />
+          <ul id="results"></ul>
+        </div>
+    </div>
+    <footer id="site-footer">
+        <div class="left">
+            <p>&nbsp;&nbsp;Copyright &copy; 2025 TRUMPF Metamation. All rights reserved.</p>
+        </div>
+        <div class="middle"></div>
+        <div class="right">
+            <p>Compiled by Bento</p>
+            <img src="../res/bento.png" />
+        </div>
+    </footer>
+    <script>
+        // The baseLevel is used to assign the search result pages.
+        var baseLevel = "../res".replace("res", "");
+    </script>
+    <script src="https://unpkg.com/lunr/lunr.js"></script>
+    <script src="../res/index.js"></script>
+    <script src="../res/files.js"></script>
+    <script src="../res/site.js"></script>
+
+    
+</body>
+</html>

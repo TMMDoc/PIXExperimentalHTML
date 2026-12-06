@@ -1,0 +1,507 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="../../res/fonts/fonts.css">
+  <link rel="stylesheet" href="../../res/bento.css">
+  <link rel="stylesheet" href="../../res/site.css">
+  <link rel="stylesheet" href="../../res/tree.css">
+  <link rel="stylesheet" href="../../res/sibling.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  
+  <title>Create Symmetrical</title>
+</head>
+<body id="site-body" onload="sLoaded()">
+    <script>
+        // Restore the TOC panel state before first paint (default: collapsed).
+        try { if (localStorage.getItem("bento-toc") == "open") document.body.classList.add("toc-open"); } catch (e) { }
+    </script>
+    <header id="site-header">
+        <div id="header-logo"><img src="../../img/white-logo.png" width="103" height="34" /></div>
+        <div><p>Pix User Manual</p></div>
+    </header>
+    <div id="site-main">
+        <nav id="site-nav">
+            <div class="treesite">
+ <ul>
+  <li><button class="tree blank"></button><a href="../../Index.html">Welcome to Pix</a></li>
+  <li><button class="tree blank"></button><a href="../../Overview.html">Toolbar overview</a></li>
+  <li>
+   <button class="tree closed"></button>
+   <a href="../../Workflows/Index.html">Workflows</a>
+   <ul class="hide">
+    <li><button class="tree blank"></button><a href="../../Workflows/ExtractParts.html">Extract Parts</a></li>
+    <li><button class="tree blank"></button><a href="../../Workflows/CleanImport.html">Cleaning up an imported drawing</a></li>
+    <li><button class="tree blank"></button><a href="../../Workflows/AutocleanupOverview.html">Autocleanup at a Glance</a></li>
+    <li><button class="tree blank"></button><a href="../../Workflows/Technology.html">Annotate Technology</a></li>
+    <li><button class="tree blank"></button><a href="../../Workflows/Layers.html">Layers at a Glance</a></li>
+    <li><button class="tree blank"></button><a href="../../Workflows/ConstructionLines.html">Construction Lines at a Glance</a></li>
+    <li><button class="tree blank"></button><a href="../../Workflows/SheetMetalOverview.html">Sheet Metal at a Glance</a></li>
+   </ul>
+  </li>
+  <li>
+   <button class="tree closed"></button>
+   <a href="../../Menus/Index.html">Menus</a>
+   <ul class="hide">
+    <li><button class="tree blank"></button><a href="../../Menus/File.html">File Menu</a></li>
+    <li><button class="tree blank"></button><a href="../../Menus/Edit.html">Edit Menu</a></li>
+    <li><button class="tree blank"></button><a href="../../Menus/View.html">View Menu</a></li>
+    <li><button class="tree blank"></button><a href="../../Menus/Part.html">Part Menu</a></li>
+   </ul>
+  </li>
+  <li>
+   <button class="tree open"></button>
+   <a href="../Index.html">Toolbar commands</a>
+   <ul>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Select/Index.html">Select</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Select/Pick.html">Pick</a></li>
+      <li><button class="tree blank"></button><a href="../Select/Info.html">Info</a></li>
+      <li><button class="tree blank"></button><a href="../Select/Measure.html">Measure</a></li>
+      <li><button class="tree blank"></button><a href="../Select/SelectText.html">Select Text</a></li>
+      <li><button class="tree blank"></button><a href="../Select/SelectTriangle.html">Select Triangle</a></li>
+      <li><button class="tree blank"></button><a href="../Select/SelectOuterContour.html">Select Outer Contour</a></li>
+      <li><button class="tree blank"></button><a href="../Select/SelectPolylines.html">Select Polylines</a></li>
+      <li><button class="tree blank"></button><a href="../Select/SelectDimensions.html">Select Dimensions</a></li>
+      <li><button class="tree blank"></button><a href="../Select/SelectHairCross.html">Select Hair Cross</a></li>
+      <li><button class="tree blank"></button><a href="../Select/SelectConcentricCircle.html">Select Outer Concentric Circle</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Line/Index.html">Line</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Line/Line.html">Line</a></li>
+      <li><button class="tree blank"></button><a href="../Line/Lines.html">Polyline</a></li>
+      <li><button class="tree blank"></button><a href="../Line/LineParallel.html">Parallel line</a></li>
+      <li><button class="tree blank"></button><a href="../Line/LinePerp.html">Perpendicular line</a></li>
+      <li><button class="tree blank"></button><a href="../Line/Arc.html">Arc</a></li>
+      <li><button class="tree blank"></button><a href="../Line/Arc2P.html">2-Point arc</a></li>
+      <li><button class="tree blank"></button><a href="../Line/Arc3P.html">3-Point arc</a></li>
+      <li><button class="tree blank"></button><a href="../Line/ArcTangent.html">Tangent-Point arc</a></li>
+      <li><button class="tree blank"></button><a href="../Line/Point.html">Point</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Polyline/Index.html">Polyline</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Polyline/Circle.html">Circle</a></li>
+      <li><button class="tree blank"></button><a href="../Polyline/Circle2P.html">2-Point circle</a></li>
+      <li><button class="tree blank"></button><a href="../Polyline/Circle3P.html">3-Point circle</a></li>
+      <li><button class="tree blank"></button><a href="../Polyline/Rect.html">Rectangle</a></li>
+      <li><button class="tree blank"></button><a href="../Polyline/RectCenter.html">Center-Point rectangle</a></li>
+      <li><button class="tree blank"></button><a href="../Polyline/PolyInscribe.html">Inscribed polygon</a></li>
+      <li><button class="tree blank"></button><a href="../Polyline/PolyCircumscribe.html">Circumscribed polygon</a></li>
+      <li><button class="tree blank"></button><a href="../Polyline/PolyEdge.html">Edge polygon</a></li>
+      <li><button class="tree blank"></button><a href="../Polyline/ExplodePolyline.html">Explode Polyline</a></li>
+      <li><button class="tree blank"></button><a href="../Polyline/JoinPolylines.html">Join Polylines</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Corner/Index.html">Corner</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Corner/Fillet.html">Fillet</a></li>
+      <li><button class="tree blank"></button><a href="../Corner/Chamfer.html">Chamfer</a></li>
+      <li><button class="tree blank"></button><a href="../Corner/InFillet.html">Inside fillet</a></li>
+      <li><button class="tree blank"></button><a href="../Corner/CornerStep.html">Corner step</a></li>
+      <li><button class="tree blank"></button><a href="../Corner/EdgeRecess.html">Edge recess</a></li>
+      <li><button class="tree blank"></button><a href="../Corner/EdgeU.html">Edge U-Cut</a></li>
+      <li><button class="tree blank"></button><a href="../Corner/EdgeV.html">Edge V-Cut</a></li>
+      <li><button class="tree blank"></button><a href="../Corner/KeySlot.html">Key slot</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Extend/Index.html">Extend</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Extend/Trim.html">Trim</a></li>
+      <li><button class="tree blank"></button><a href="../Extend/Extend.html">Extend</a></li>
+      <li><button class="tree blank"></button><a href="../Extend/Divide.html">Divide</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Construction/Index.html">Construction</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Construction/ShiftOrigin.html">Shift Origin</a></li>
+      <li><button class="tree blank"></button><a href="../Construction/ConsLine.html">Construction Line</a></li>
+      <li><button class="tree blank"></button><a href="../Construction/ConsHorz.html">Horizontal Construction Line</a></li>
+      <li><button class="tree blank"></button><a href="../Construction/ConsVert.html">Vertical Construction Line</a></li>
+      <li><button class="tree blank"></button><a href="../Construction/ConsParallel.html">Parallel construction line</a></li>
+      <li><button class="tree blank"></button><a href="../Construction/ConsCircle.html">Construction Circle</a></li>
+      <li><button class="tree blank"></button><a href="../Construction/ConsText.html">Helper Text</a></li>
+      <li><button class="tree blank"></button><a href="../Construction/ConsDel.html">Delete construction lines</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Modify/Index.html">Modify</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Modify/Move.html">Move</a></li>
+      <li><button class="tree blank"></button><a href="../Modify/Rotate.html">Rotate</a></li>
+      <li><button class="tree blank"></button><a href="../Modify/Scale.html">Scale</a></li>
+      <li><button class="tree blank"></button><a href="../Modify/Mirror.html">Mirror</a></li>
+      <li><button class="tree blank"></button><a href="../Modify/RectArray.html">Rectangular array</a></li>
+      <li><button class="tree blank"></button><a href="../Modify/PolarArray.html">Polar array</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Dimension/Index.html">Dimension</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Dimension/Dim2P.html">Linear Dimension</a></li>
+      <li><button class="tree blank"></button><a href="../Dimension/DimBaseline.html">Baseline Dimension</a></li>
+      <li><button class="tree blank"></button><a href="../Dimension/DimContinue.html">Continue Dimension</a></li>
+      <li><button class="tree blank"></button><a href="../Dimension/DimAngle.html">Angle Dimension</a></li>
+      <li><button class="tree blank"></button><a href="../Dimension/DimAngle3P.html">3-Point Angle Dimension</a></li>
+      <li><button class="tree blank"></button><a href="../Dimension/DimRadius.html">Radius Dimension</a></li>
+      <li><button class="tree blank"></button><a href="../Dimension/DimDiameter.html">Diameter Dimension</a></li>
+      <li><button class="tree blank"></button><a href="../Dimension/DimCallout.html">Callout Dimension</a></li>
+      <li><button class="tree blank"></button><a href="../Dimension/DimSegment.html">Segment Dimension</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Shapes/Index.html">Shapes</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Shapes/ParametricDucts.html">Parametric Duct</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Bend/Index.html">Bend</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Bend/EditBend.html">Bend</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree open"></button>
+     <a href="Index.html">Sheet Metal</a>
+     <ul>
+      <li><button class="tree blank"></button><a href="BendHelper.html">Bend Helper</a></li>
+      <li><button class="tree blank"></button><a href="SupportTriangle.html">Support triangle</a></li>
+      <li><button class="tree blank"></button><a class="active" href="CreateSymmetrical.html">Create Symmetrical</a></li>
+      <li><button class="tree blank"></button><a href="Voronoi.html">Voronoi Perforation</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Cleanup/Index.html">Cleanup</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Cleanup/Join.html">Join</a></li>
+      <li><button class="tree blank"></button><a href="../Cleanup/Decurve.html">Decurve</a></li>
+      <li><button class="tree blank"></button><a href="../Cleanup/RemoveSmallSegs.html">Remove Small Segments</a></li>
+      <li><button class="tree blank"></button><a href="../Cleanup/MarkOpenPlines.html">Mark Open Polylines</a></li>
+      <li><button class="tree blank"></button><a href="../Cleanup/HighlightOverlaps.html">Highlight Overlaps</a></li>
+      <li><button class="tree blank"></button><a href="../Cleanup/MarkNonTangent.html">Mark Non-Tangent Corners</a></li>
+      <li><button class="tree blank"></button><a href="../Cleanup/MarkLargeRadius.html">Mark Large Radius</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Autocleanup/Index.html">Autocleanup</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Autocleanup/CreateOuter.html">Create Outer Contour</a></li>
+      <li><button class="tree blank"></button><a href="../Autocleanup/FindInner.html">Find Inner</a></li>
+      <li><button class="tree blank"></button><a href="../Autocleanup/DeleteOverlays.html">Delete Overlays</a></li>
+      <li><button class="tree blank"></button><a href="../Autocleanup/AutoBendlines.html">Auto Bend Lines</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Layer/Index.html">Layer</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Layer/LayerSetup.html">Layer Setup</a></li>
+     </ul>
+    </li>
+   </ul>
+  </li>
+  <li>
+   <button class="tree closed"></button>
+   <a href="../../MCP/Index.html">AI Assistant (MCP)</a>
+   <ul class="hide">
+    <li><button class="tree blank"></button><a href="../../MCP/General.html">General</a></li>
+    <li><button class="tree blank"></button><a href="../../MCP/Install.html">Install</a></li>
+    <li><button class="tree blank"></button><a href="../../MCP/Skills.html">Skills</a></li>
+   </ul>
+  </li>
+ </ul>
+</div>
+
+        </nav>
+        <div id="site-nav-right">
+            <nav id="site-crumb">
+ <div>
+  <button>
+   <img src="../../res/home.png">
+  </button>
+ </div>
+ <div>
+  <a href="../Index.html">Toolbar commands</a>
+ </div>
+ <div>/</div>
+ <div>
+  <a href="Index.html">Sheet Metal</a>
+ </div>
+ <div>/</div>
+ <div>
+  <a href="CreateSymmetrical.html">Create Symmetrical</a>
+ </div>
+</nav>
+
+            <div id="site-crumb-below">
+                <div id="site-toc-left">
+                    <article id="article">
+                        <h1>Create Symmetrical</h1>
+<div id="preamble">
+<div class="sectionbody">
+<div class="paragraph">
+<p>The <strong>Create Symmetrical</strong> <span class="image"><img src="img/CreateSymmetrical.png" alt="Create Symmetrical" width="16"></span> tool
+mirrors selected contour elements across a symmetry line and puts the mirrored copy
+into the outer contour on the other side, replacing what was there.</p>
+</div>
+<div class="paragraph">
+<p>Use it when a symmetrical part has been drawn or changed on one side only. Design one
+side, then let Pix build the other side: for example, add a support flange next to one
+bend line while the other side still has its old, plain flange.</p>
+</div>
+<div class="imageblock">
+<div class="content">
+<a class="image" href="img/Symmetrical.mp4"><img src="img/Symmetrical_preview.png" alt="Demo video" width="640"></a>
+</div>
+<div class="title">Figure 1. Demo video - click to play</div>
+</div>
+<div class="paragraph">
+<p><a href="img/Symmetrical.mp4">Demo video</a></p>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_what_the_tool_does">What the tool does</h2>
+<div class="sectionbody">
+<div class="olist arabic">
+<ol class="arabic">
+<li>
+<p>It joins the selected elements and mirrors them across the symmetry line.</p>
+</li>
+<li>
+<p>It removes the matching portion of the outer contour on the other side, that is the
+old counterpart between the two ends of the mirrored elements.</p>
+</li>
+<li>
+<p>It inserts the mirrored elements in its place.</p>
+</li>
+<li>
+<p>It joins the whole outer contour into a single polyline, closed where its ends meet.</p>
+</li>
+</ol>
+</div>
+<div class="paragraph">
+<p>Holes, bend lines, bend cuts and other geometry are not changed.</p>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_using_the_mouse">Using the mouse</h2>
+<div class="sectionbody">
+<div class="olist arabic">
+<ol class="arabic">
+<li>
+<p>Select the contour elements to mirror with the <a href="../Select/Pick.html">Pick</a> tool. Hold
+<kbd>Shift</kbd> to add more elements to the selection.</p>
+</li>
+<li>
+<p>Select the <strong>Create Symmetrical</strong> tool.</p>
+</li>
+<li>
+<p>Pick the start point of the symmetry line.</p>
+</li>
+<li>
+<p>Pick the end point of the symmetry line. While you move the mouse, the symmetry line
+and the resulting contour are previewed.</p>
+</li>
+</ol>
+</div>
+<div class="paragraph">
+<p>The second click applies the change as a single undo step.</p>
+</div>
+<div class="admonitionblock tip">
+<table>
+<tr>
+<td class="icon">
+<div class="title">Tip</div>
+</td>
+<td class="content">
+The contour is often one polyline, so a click selects all of it. To select single
+segments, first break it up with <a href="../Polyline/ExplodePolyline.html">Explode Polyline</a>,
+then pick the segments you want to mirror. The tool joins the contour into one polyline
+again.
+</td>
+</tr>
+</table>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_using_the_keyboard">Using the keyboard</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>Type the <strong>Start</strong> and <strong>End</strong> point coordinates of the symmetry line and press
+<kbd>Enter</kbd>. A symmetry line only needs two points on it, so for a part that is
+symmetrical about x = 42.5 you could type <strong>Start</strong> <em>42.5, 0</em> and <strong>End</strong> <em>42.5, 100</em>.</p>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_example_a_symmetrical_support_flange">Example: a symmetrical support flange</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>This is the workflow shown in the demo video. The part has a main face between two
+bend lines, and a new, slanted flange is wanted on both sides.</p>
+</div>
+<div class="olist arabic">
+<ol class="arabic">
+<li>
+<p>Draw the new flange on one side only, for example with the
+<a href="../Polyline/Index.html">Polyline</a> tool. Construction aids such as a
+<a href="../Construction/ConsCircle.html">Construction Circle</a> help to find the points.</p>
+</li>
+<li>
+<p>Trim away what is no longer needed, so the new elements connect to the outer contour.</p>
+</li>
+<li>
+<p>Select the new elements: here the slanted edge and the bottom edge out to the bend
+line. Explode the contour first if a click selects too much (see the tip above).</p>
+</li>
+<li>
+<p>Select <strong>Create Symmetrical</strong> and pick the symmetry line, here the vertical line
+halfway between the two bend lines. Snap to the midpoint of an edge, or type the
+points.</p>
+</li>
+<li>
+<p>Pix replaces the plain flange on the other side with the mirror image and closes the
+outer contour.</p>
+</li>
+<li>
+<p>Check the result in the 3D fold view.</p>
+</li>
+</ol>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_rules">Rules</h2>
+<div class="sectionbody">
+<table class="tableblock frame-all grid-all stretch">
+<colgroup>
+<col style="width: 25%;">
+<col style="width: 75%;">
+</colgroup>
+<tbody>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Selection</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">The selected elements must form <strong>one connected chain</strong> of lines and arcs,
+lying on one side of the symmetry line. A selection with gaps or branches gives no
+preview, and the click does nothing.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Connection</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Both ends of the mirrored chain must land on the outer contour of the
+other side, on a corner or anywhere along an edge. If that side is open, the mirrored
+chain just bridges the open ends and closes the contour.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Which part is replaced</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Of the two ways around the contour between the mirrored ends,
+Pix replaces the one that does not reach into the selected side.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Layer</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Only contour elements on the layer of the selected elements take part.
+Elements on the <strong>Helper</strong> layer never count as contour.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Arcs</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Mirrored arcs keep their shape.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Undo</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">The whole change is one step: one <span class="keyseq"><kbd>Ctrl</kbd>+<kbd>Z</kbd></span> restores the old contour.</p></td>
+</tr>
+</tbody>
+</table>
+<div class="paragraph">
+<p>If nothing is previewed, check that the selection is connected and that its mirror
+image actually meets the contour on the other side.</p>
+</div>
+<div class="paragraph">
+<p>See also <a href="../Modify/Mirror.html">Mirror</a>, which copies or mirrors whole elements without
+changing the contour.</p>
+</div>
+</div>
+</div>
+
+                    </article>
+                </div>
+                <div id="site-toc-holder">
+                    <aside id="site-toc">
+ <h3>Contents</h3>
+ <ul>
+  <li level="1">
+   <a href="#_what_the_tool_does">What the tool does</a>
+  </li>
+  <li level="1">
+   <a href="#_using_the_mouse">Using the mouse</a>
+  </li>
+  <li level="1">
+   <a href="#_using_the_keyboard">Using the keyboard</a>
+  </li>
+  <li level="1">
+   <a href="#_example_a_symmetrical_support_flange">Example: a symmetrical support flange</a>
+  </li>
+  <li level="1">
+   <a href="#_rules">Rules</a>
+  </li>
+ </ul>
+</aside>
+
+                    <button id="toc-toggle" type="button" onclick="sTocToggle()" title="Show contents" aria-controls="site-toc" aria-expanded="false"><i class="fa fa-angle-double-left"></i></button>
+                </div>
+            </div>
+            <nav class="pagination">
+ <span class="prev"><a href="SupportTriangle.html">Support triangle</a></span>
+ <span class="next"><a href="Voronoi.html">Voronoi Perforation</a></span>
+</nav>
+
+        </div>
+        <div id="searchbox">
+          <input id="searchinput" type="search" placeholder="Search... (Key: F)" autocomplete="false" size="30" />
+          <ul id="results"></ul>
+        </div>
+    </div>
+    <footer id="site-footer">
+        <div class="left">
+            <p>&nbsp;&nbsp;Copyright &copy; 2025 TRUMPF Metamation. All rights reserved.</p>
+        </div>
+        <div class="middle"></div>
+        <div class="right">
+            <p>Compiled by Bento</p>
+            <img src="../../res/bento.png" />
+        </div>
+    </footer>
+    <script>
+        // The baseLevel is used to assign the search result pages.
+        var baseLevel = "../../res".replace("res", "");
+    </script>
+    <script src="https://unpkg.com/lunr/lunr.js"></script>
+    <script src="../../res/index.js"></script>
+    <script src="../../res/files.js"></script>
+    <script src="../../res/site.js"></script>
+
+    
+</body>
+</html>

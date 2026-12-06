@@ -1,0 +1,437 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="../res/fonts/fonts.css">
+  <link rel="stylesheet" href="../res/bento.css">
+  <link rel="stylesheet" href="../res/site.css">
+  <link rel="stylesheet" href="../res/tree.css">
+  <link rel="stylesheet" href="../res/sibling.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  
+  <title>Cleaning up an imported drawing</title>
+</head>
+<body id="site-body" onload="sLoaded()">
+    <script>
+        // Restore the TOC panel state before first paint (default: collapsed).
+        try { if (localStorage.getItem("bento-toc") == "open") document.body.classList.add("toc-open"); } catch (e) { }
+    </script>
+    <header id="site-header">
+        <div id="header-logo"><img src="../img/white-logo.png" width="103" height="34" /></div>
+        <div><p>Pix User Manual</p></div>
+    </header>
+    <div id="site-main">
+        <nav id="site-nav">
+            <div class="treesite">
+ <ul>
+  <li><button class="tree blank"></button><a href="../Index.html">Welcome to Pix</a></li>
+  <li><button class="tree blank"></button><a href="../Overview.html">Toolbar overview</a></li>
+  <li>
+   <button class="tree open"></button>
+   <a href="Index.html">Workflows</a>
+   <ul>
+    <li><button class="tree blank"></button><a href="ExtractParts.html">Extract Parts</a></li>
+    <li><button class="tree blank"></button><a class="active" href="CleanImport.html">Cleaning up an imported drawing</a></li>
+    <li><button class="tree blank"></button><a href="AutocleanupOverview.html">Autocleanup at a Glance</a></li>
+    <li><button class="tree blank"></button><a href="Technology.html">Annotate Technology</a></li>
+    <li><button class="tree blank"></button><a href="Layers.html">Layers at a Glance</a></li>
+    <li><button class="tree blank"></button><a href="ConstructionLines.html">Construction Lines at a Glance</a></li>
+    <li><button class="tree blank"></button><a href="SheetMetalOverview.html">Sheet Metal at a Glance</a></li>
+   </ul>
+  </li>
+  <li>
+   <button class="tree closed"></button>
+   <a href="../Menus/Index.html">Menus</a>
+   <ul class="hide">
+    <li><button class="tree blank"></button><a href="../Menus/File.html">File Menu</a></li>
+    <li><button class="tree blank"></button><a href="../Menus/Edit.html">Edit Menu</a></li>
+    <li><button class="tree blank"></button><a href="../Menus/View.html">View Menu</a></li>
+    <li><button class="tree blank"></button><a href="../Menus/Part.html">Part Menu</a></li>
+   </ul>
+  </li>
+  <li>
+   <button class="tree closed"></button>
+   <a href="../Commands/Index.html">Toolbar commands</a>
+   <ul class="hide">
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Commands/Select/Index.html">Select</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Commands/Select/Pick.html">Pick</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Select/Info.html">Info</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Select/Measure.html">Measure</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Select/SelectText.html">Select Text</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Select/SelectTriangle.html">Select Triangle</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Select/SelectOuterContour.html">Select Outer Contour</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Select/SelectPolylines.html">Select Polylines</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Select/SelectDimensions.html">Select Dimensions</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Select/SelectHairCross.html">Select Hair Cross</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Select/SelectConcentricCircle.html">Select Outer Concentric Circle</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Commands/Line/Index.html">Line</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Commands/Line/Line.html">Line</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Line/Lines.html">Polyline</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Line/LineParallel.html">Parallel line</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Line/LinePerp.html">Perpendicular line</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Line/Arc.html">Arc</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Line/Arc2P.html">2-Point arc</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Line/Arc3P.html">3-Point arc</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Line/ArcTangent.html">Tangent-Point arc</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Line/Point.html">Point</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Commands/Polyline/Index.html">Polyline</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Commands/Polyline/Circle.html">Circle</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Polyline/Circle2P.html">2-Point circle</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Polyline/Circle3P.html">3-Point circle</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Polyline/Rect.html">Rectangle</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Polyline/RectCenter.html">Center-Point rectangle</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Polyline/PolyInscribe.html">Inscribed polygon</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Polyline/PolyCircumscribe.html">Circumscribed polygon</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Polyline/PolyEdge.html">Edge polygon</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Polyline/ExplodePolyline.html">Explode Polyline</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Polyline/JoinPolylines.html">Join Polylines</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Commands/Corner/Index.html">Corner</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Commands/Corner/Fillet.html">Fillet</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Corner/Chamfer.html">Chamfer</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Corner/InFillet.html">Inside fillet</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Corner/CornerStep.html">Corner step</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Corner/EdgeRecess.html">Edge recess</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Corner/EdgeU.html">Edge U-Cut</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Corner/EdgeV.html">Edge V-Cut</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Corner/KeySlot.html">Key slot</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Commands/Extend/Index.html">Extend</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Commands/Extend/Trim.html">Trim</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Extend/Extend.html">Extend</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Extend/Divide.html">Divide</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Commands/Construction/Index.html">Construction</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Commands/Construction/ShiftOrigin.html">Shift Origin</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Construction/ConsLine.html">Construction Line</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Construction/ConsHorz.html">Horizontal Construction Line</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Construction/ConsVert.html">Vertical Construction Line</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Construction/ConsParallel.html">Parallel construction line</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Construction/ConsCircle.html">Construction Circle</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Construction/ConsText.html">Helper Text</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Construction/ConsDel.html">Delete construction lines</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Commands/Modify/Index.html">Modify</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Commands/Modify/Move.html">Move</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Modify/Rotate.html">Rotate</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Modify/Scale.html">Scale</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Modify/Mirror.html">Mirror</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Modify/RectArray.html">Rectangular array</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Modify/PolarArray.html">Polar array</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Commands/Dimension/Index.html">Dimension</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Commands/Dimension/Dim2P.html">Linear Dimension</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Dimension/DimBaseline.html">Baseline Dimension</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Dimension/DimContinue.html">Continue Dimension</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Dimension/DimAngle.html">Angle Dimension</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Dimension/DimAngle3P.html">3-Point Angle Dimension</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Dimension/DimRadius.html">Radius Dimension</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Dimension/DimDiameter.html">Diameter Dimension</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Dimension/DimCallout.html">Callout Dimension</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Dimension/DimSegment.html">Segment Dimension</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Commands/Shapes/Index.html">Shapes</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Commands/Shapes/ParametricDucts.html">Parametric Duct</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Commands/Bend/Index.html">Bend</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Commands/Bend/EditBend.html">Bend</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Commands/SheetMetal/Index.html">Sheet Metal</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Commands/SheetMetal/BendHelper.html">Bend Helper</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/SheetMetal/SupportTriangle.html">Support triangle</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/SheetMetal/CreateSymmetrical.html">Create Symmetrical</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/SheetMetal/Voronoi.html">Voronoi Perforation</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Commands/Cleanup/Index.html">Cleanup</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Commands/Cleanup/Join.html">Join</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Cleanup/Decurve.html">Decurve</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Cleanup/RemoveSmallSegs.html">Remove Small Segments</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Cleanup/MarkOpenPlines.html">Mark Open Polylines</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Cleanup/HighlightOverlaps.html">Highlight Overlaps</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Cleanup/MarkNonTangent.html">Mark Non-Tangent Corners</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Cleanup/MarkLargeRadius.html">Mark Large Radius</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Commands/Autocleanup/Index.html">Autocleanup</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Commands/Autocleanup/CreateOuter.html">Create Outer Contour</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Autocleanup/FindInner.html">Find Inner</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Autocleanup/DeleteOverlays.html">Delete Overlays</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Autocleanup/AutoBendlines.html">Auto Bend Lines</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Commands/Layer/Index.html">Layer</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Commands/Layer/LayerSetup.html">Layer Setup</a></li>
+     </ul>
+    </li>
+   </ul>
+  </li>
+  <li>
+   <button class="tree closed"></button>
+   <a href="../MCP/Index.html">AI Assistant (MCP)</a>
+   <ul class="hide">
+    <li><button class="tree blank"></button><a href="../MCP/General.html">General</a></li>
+    <li><button class="tree blank"></button><a href="../MCP/Install.html">Install</a></li>
+    <li><button class="tree blank"></button><a href="../MCP/Skills.html">Skills</a></li>
+   </ul>
+  </li>
+ </ul>
+</div>
+
+        </nav>
+        <div id="site-nav-right">
+            <nav id="site-crumb">
+ <div>
+  <button>
+   <img src="../res/home.png">
+  </button>
+ </div>
+ <div>
+  <a href="Index.html">Workflows</a>
+ </div>
+ <div>/</div>
+ <div>
+  <a href="CleanImport.html">Cleaning up an imported drawing</a>
+ </div>
+</nav>
+
+            <div id="site-crumb-below">
+                <div id="site-toc-left">
+                    <article id="article">
+                        <h1>Cleaning up an imported drawing</h1>
+<div id="preamble">
+<div class="sectionbody">
+<div class="paragraph">
+<p>Customer drawings usually contain much more than the part outline: many layers,
+dimensions, centre-mark crosshairs through the holes, texts and construction
+geometry - and often edges that are drawn twice. Before the part can be cut, all of
+this has to go. The steps below remove it quickly, and the
+<a href="#_cleanup_tools_at_a_glance">Cleanup tools</a> fix what is left: open contours, tiny
+segments and kinks.</p>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_steps">Steps</h2>
+<div class="sectionbody">
+<div class="olist arabic">
+<ol class="arabic">
+<li>
+<p><strong>Open the drawing</strong> with <span class="menuseq"><b class="menu">File</b>&#160;<b class="caret">&#8250;</b> <b class="menuitem">Open&#8230;&#8203;</b></span>. If it comes in at the wrong size,
+correct the units with <a href="../Menus/Part.html">Part &gt; DXF Units</a>.</p>
+</li>
+<li>
+<p><strong>Get the layers under control.</strong> Open the Layers panel with <span class="menuseq"><b class="menu">View</b>&#160;<b class="caret">&#8250;</b> <b class="menuitem">Sidebar</b></span>
+(<span class="keyseq"><kbd>Ctrl</kbd>+<kbd>L</kbd></span>). Freeze the layers you do not need, so they are hidden and cannot be
+selected, and lock the layers you want to keep seeing but must not change. In Pick
+mode, clicking an element highlights its layer in the panel. See
+<a href="../Commands/Layer/LayerSetup.html">Layers</a>.</p>
+</li>
+<li>
+<p><strong>Remove the dimensions.</strong> Use <a href="../Commands/Select/SelectDimensions.html">Select Dimensions</a>
+to select all dimension lines, arrowheads, extension lines and dimension texts,
+then press <kbd>Del</kbd>.</p>
+</li>
+<li>
+<p><strong>Remove the centre marks.</strong> Use <a href="../Commands/Select/SelectHairCross.html">Select Hair Cross</a>
+to select the crosshair lines drawn through the holes - the holes themselves stay
+unselected - then press <kbd>Del</kbd>.</p>
+</li>
+<li>
+<p><strong>Remove the texts.</strong> Use <a href="../Commands/Select/SelectText.html">Select Text</a> to select the
+remaining part numbers and annotations, then press <kbd>Del</kbd>.</p>
+</li>
+<li>
+<p><strong>Remove double lines.</strong> Overlapping (double-drawn) lines, circles and arcs are marked
+in red-brown as soon as the drawing opens, and the marks update as you edit. Choose
+<a href="../Commands/Autocleanup/DeleteOverlays.html">Delete Overlays</a>, adjust the <strong>Tolerance</strong>
+if needed (the marks update), then click anywhere in the drawing to delete the duplicates. Double lines are a
+serious problem in production: the laser would cut the same edge twice.</p>
+</li>
+<li>
+<p><strong>Close the contours</strong> with <a href="../Commands/Autocleanup/CreateOuter.html">Create Outer Contour</a>
+and <a href="../Commands/Autocleanup/FindInner.html">Find Inner</a>, as described in
+<a href="ExtractParts.html">Extract Parts</a>.</p>
+</li>
+<li>
+<p><strong>Save</strong> with <span class="menuseq"><b class="menu">File</b>&#160;<b class="caret">&#8250;</b> <b class="menuitem">Save As&#8230;&#8203;</b></span> (<span class="keyseq"><kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>S</kbd></span>).</p>
+</li>
+</ol>
+</div>
+<div class="paragraph">
+<p>Each step can be undone with <span class="menuseq"><b class="menu">Edit</b>&#160;<b class="caret">&#8250;</b> <b class="menuitem">Undo</b></span> (<span class="keyseq"><kbd>Ctrl</kbd>+<kbd>Z</kbd></span>) if it removes too much.</p>
+</div>
+<div class="paragraph">
+<p>Sample drawings: <code>Base Plate 215-25-2.dxf</code>, <code>QS1076L-05R - REV001.dxf</code></p>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_cleanup_tools_at_a_glance">Cleanup tools at a glance</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p><strong>Find the defects, then fix them.</strong> After the steps above, imported geometry can still
+hide small problems: open contours, double lines, tiny stray segments, slight kinks.
+The <strong>Cleanup</strong> tools show them to you and repair them.</p>
+</div>
+<div class="paragraph">
+<p><a href="../Commands/Cleanup/img/Pix_lointLines.mp4">Watch Join in action</a></p>
+</div>
+<table class="tableblock frame-all grid-all stretch">
+<colgroup>
+<col style="width: 40%;">
+<col style="width: 60%;">
+</colgroup>
+<thead>
+<tr>
+<th class="tableblock halign-left valign-top">I want to &#8230;&#8203;</th>
+<th class="tableblock halign-left valign-top">I do this</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><strong>See</strong> which contours are open</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><strong>Mark Open Polylines</strong>: open contours are selected, their ends marked.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><strong>See</strong> double lines</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><strong>Highlight Overlaps</strong>. <kbd>Ctrl</kbd>+click removes them all.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><strong>See</strong> slight kinks</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><strong>Mark Non-Tangent Corners</strong> and press <kbd>Enter</kbd>.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><strong>See</strong> almost-straight arcs</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><strong>Mark Large Radius</strong> and press <kbd>Enter</kbd>.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><strong>Connect</strong> loose pieces</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><strong>Join</strong>: click the pieces one after the other. A closed loop finishes by itself.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><strong>Remove</strong> tiny segments</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><strong>Remove Small Segments</strong>: set the length, drag a rectangle around them.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><strong>Turn a spline</strong> into lines</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><strong>Decurve</strong>: click it, or <kbd>Ctrl</kbd>+click for all splines.</p></td>
+</tr>
+</tbody>
+</table>
+<div class="paragraph">
+<p><strong>Marking tools never change the drawing</strong>, so look first and fix afterwards. Every
+fix can be undone with <span class="keyseq"><kbd>Ctrl</kbd>+<kbd>Z</kbd></span>.</p>
+</div>
+<div class="paragraph">
+<p>More: <a href="../Commands/Cleanup/Index.html">Cleanup</a>. Next:
+<a href="AutocleanupOverview.html">Autocleanup at a Glance</a> builds the closed contours.</p>
+</div>
+</div>
+</div>
+
+                    </article>
+                </div>
+                <div id="site-toc-holder">
+                    <aside id="site-toc">
+ <h3>Contents</h3>
+ <ul>
+  <li level="1">
+   <a href="#_steps">Steps</a>
+  </li>
+  <li level="1">
+   <a href="#_cleanup_tools_at_a_glance">Cleanup tools at a glance</a>
+  </li>
+ </ul>
+</aside>
+
+                    <button id="toc-toggle" type="button" onclick="sTocToggle()" title="Show contents" aria-controls="site-toc" aria-expanded="false"><i class="fa fa-angle-double-left"></i></button>
+                </div>
+            </div>
+            <nav class="pagination">
+ <span class="prev"><a href="ExtractParts.html">Extract Parts</a></span>
+ <span class="next"><a href="AutocleanupOverview.html">Autocleanup at a Glance</a></span>
+</nav>
+
+        </div>
+        <div id="searchbox">
+          <input id="searchinput" type="search" placeholder="Search... (Key: F)" autocomplete="false" size="30" />
+          <ul id="results"></ul>
+        </div>
+    </div>
+    <footer id="site-footer">
+        <div class="left">
+            <p>&nbsp;&nbsp;Copyright &copy; 2025 TRUMPF Metamation. All rights reserved.</p>
+        </div>
+        <div class="middle"></div>
+        <div class="right">
+            <p>Compiled by Bento</p>
+            <img src="../res/bento.png" />
+        </div>
+    </footer>
+    <script>
+        // The baseLevel is used to assign the search result pages.
+        var baseLevel = "../res".replace("res", "");
+    </script>
+    <script src="https://unpkg.com/lunr/lunr.js"></script>
+    <script src="../res/index.js"></script>
+    <script src="../res/files.js"></script>
+    <script src="../res/site.js"></script>
+
+    
+</body>
+</html>

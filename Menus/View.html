@@ -1,0 +1,577 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="../res/fonts/fonts.css">
+  <link rel="stylesheet" href="../res/bento.css">
+  <link rel="stylesheet" href="../res/site.css">
+  <link rel="stylesheet" href="../res/tree.css">
+  <link rel="stylesheet" href="../res/sibling.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  
+  <title>View Menu</title>
+</head>
+<body id="site-body" onload="sLoaded()">
+    <script>
+        // Restore the TOC panel state before first paint (default: collapsed).
+        try { if (localStorage.getItem("bento-toc") == "open") document.body.classList.add("toc-open"); } catch (e) { }
+    </script>
+    <header id="site-header">
+        <div id="header-logo"><img src="../img/white-logo.png" width="103" height="34" /></div>
+        <div><p>Pix User Manual</p></div>
+    </header>
+    <div id="site-main">
+        <nav id="site-nav">
+            <div class="treesite">
+ <ul>
+  <li><button class="tree blank"></button><a href="../Index.html">Welcome to Pix</a></li>
+  <li><button class="tree blank"></button><a href="../Overview.html">Toolbar overview</a></li>
+  <li>
+   <button class="tree closed"></button>
+   <a href="../Workflows/Index.html">Workflows</a>
+   <ul class="hide">
+    <li><button class="tree blank"></button><a href="../Workflows/ExtractParts.html">Extract Parts</a></li>
+    <li><button class="tree blank"></button><a href="../Workflows/CleanImport.html">Cleaning up an imported drawing</a></li>
+    <li><button class="tree blank"></button><a href="../Workflows/AutocleanupOverview.html">Autocleanup at a Glance</a></li>
+    <li><button class="tree blank"></button><a href="../Workflows/Technology.html">Annotate Technology</a></li>
+    <li><button class="tree blank"></button><a href="../Workflows/Layers.html">Layers at a Glance</a></li>
+    <li><button class="tree blank"></button><a href="../Workflows/ConstructionLines.html">Construction Lines at a Glance</a></li>
+    <li><button class="tree blank"></button><a href="../Workflows/SheetMetalOverview.html">Sheet Metal at a Glance</a></li>
+   </ul>
+  </li>
+  <li>
+   <button class="tree open"></button>
+   <a href="Index.html">Menus</a>
+   <ul>
+    <li><button class="tree blank"></button><a href="File.html">File Menu</a></li>
+    <li><button class="tree blank"></button><a href="Edit.html">Edit Menu</a></li>
+    <li><button class="tree blank"></button><a class="active" href="View.html">View Menu</a></li>
+    <li><button class="tree blank"></button><a href="Part.html">Part Menu</a></li>
+   </ul>
+  </li>
+  <li>
+   <button class="tree closed"></button>
+   <a href="../Commands/Index.html">Toolbar commands</a>
+   <ul class="hide">
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Commands/Select/Index.html">Select</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Commands/Select/Pick.html">Pick</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Select/Info.html">Info</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Select/Measure.html">Measure</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Select/SelectText.html">Select Text</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Select/SelectTriangle.html">Select Triangle</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Select/SelectOuterContour.html">Select Outer Contour</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Select/SelectPolylines.html">Select Polylines</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Select/SelectDimensions.html">Select Dimensions</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Select/SelectHairCross.html">Select Hair Cross</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Select/SelectConcentricCircle.html">Select Outer Concentric Circle</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Commands/Line/Index.html">Line</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Commands/Line/Line.html">Line</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Line/Lines.html">Polyline</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Line/LineParallel.html">Parallel line</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Line/LinePerp.html">Perpendicular line</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Line/Arc.html">Arc</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Line/Arc2P.html">2-Point arc</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Line/Arc3P.html">3-Point arc</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Line/ArcTangent.html">Tangent-Point arc</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Line/Point.html">Point</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Commands/Polyline/Index.html">Polyline</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Commands/Polyline/Circle.html">Circle</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Polyline/Circle2P.html">2-Point circle</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Polyline/Circle3P.html">3-Point circle</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Polyline/Rect.html">Rectangle</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Polyline/RectCenter.html">Center-Point rectangle</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Polyline/PolyInscribe.html">Inscribed polygon</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Polyline/PolyCircumscribe.html">Circumscribed polygon</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Polyline/PolyEdge.html">Edge polygon</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Polyline/ExplodePolyline.html">Explode Polyline</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Polyline/JoinPolylines.html">Join Polylines</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Commands/Corner/Index.html">Corner</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Commands/Corner/Fillet.html">Fillet</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Corner/Chamfer.html">Chamfer</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Corner/InFillet.html">Inside fillet</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Corner/CornerStep.html">Corner step</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Corner/EdgeRecess.html">Edge recess</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Corner/EdgeU.html">Edge U-Cut</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Corner/EdgeV.html">Edge V-Cut</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Corner/KeySlot.html">Key slot</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Commands/Extend/Index.html">Extend</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Commands/Extend/Trim.html">Trim</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Extend/Extend.html">Extend</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Extend/Divide.html">Divide</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Commands/Construction/Index.html">Construction</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Commands/Construction/ShiftOrigin.html">Shift Origin</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Construction/ConsLine.html">Construction Line</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Construction/ConsHorz.html">Horizontal Construction Line</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Construction/ConsVert.html">Vertical Construction Line</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Construction/ConsParallel.html">Parallel construction line</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Construction/ConsCircle.html">Construction Circle</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Construction/ConsText.html">Helper Text</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Construction/ConsDel.html">Delete construction lines</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Commands/Modify/Index.html">Modify</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Commands/Modify/Move.html">Move</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Modify/Rotate.html">Rotate</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Modify/Scale.html">Scale</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Modify/Mirror.html">Mirror</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Modify/RectArray.html">Rectangular array</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Modify/PolarArray.html">Polar array</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Commands/Dimension/Index.html">Dimension</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Commands/Dimension/Dim2P.html">Linear Dimension</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Dimension/DimBaseline.html">Baseline Dimension</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Dimension/DimContinue.html">Continue Dimension</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Dimension/DimAngle.html">Angle Dimension</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Dimension/DimAngle3P.html">3-Point Angle Dimension</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Dimension/DimRadius.html">Radius Dimension</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Dimension/DimDiameter.html">Diameter Dimension</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Dimension/DimCallout.html">Callout Dimension</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Dimension/DimSegment.html">Segment Dimension</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Commands/Shapes/Index.html">Shapes</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Commands/Shapes/ParametricDucts.html">Parametric Duct</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Commands/Bend/Index.html">Bend</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Commands/Bend/EditBend.html">Bend</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Commands/SheetMetal/Index.html">Sheet Metal</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Commands/SheetMetal/BendHelper.html">Bend Helper</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/SheetMetal/SupportTriangle.html">Support triangle</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/SheetMetal/CreateSymmetrical.html">Create Symmetrical</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/SheetMetal/Voronoi.html">Voronoi Perforation</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Commands/Cleanup/Index.html">Cleanup</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Commands/Cleanup/Join.html">Join</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Cleanup/Decurve.html">Decurve</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Cleanup/RemoveSmallSegs.html">Remove Small Segments</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Cleanup/MarkOpenPlines.html">Mark Open Polylines</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Cleanup/HighlightOverlaps.html">Highlight Overlaps</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Cleanup/MarkNonTangent.html">Mark Non-Tangent Corners</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Cleanup/MarkLargeRadius.html">Mark Large Radius</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Commands/Autocleanup/Index.html">Autocleanup</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Commands/Autocleanup/CreateOuter.html">Create Outer Contour</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Autocleanup/FindInner.html">Find Inner</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Autocleanup/DeleteOverlays.html">Delete Overlays</a></li>
+      <li><button class="tree blank"></button><a href="../Commands/Autocleanup/AutoBendlines.html">Auto Bend Lines</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Commands/Layer/Index.html">Layer</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Commands/Layer/LayerSetup.html">Layer Setup</a></li>
+     </ul>
+    </li>
+   </ul>
+  </li>
+  <li>
+   <button class="tree closed"></button>
+   <a href="../MCP/Index.html">AI Assistant (MCP)</a>
+   <ul class="hide">
+    <li><button class="tree blank"></button><a href="../MCP/General.html">General</a></li>
+    <li><button class="tree blank"></button><a href="../MCP/Install.html">Install</a></li>
+    <li><button class="tree blank"></button><a href="../MCP/Skills.html">Skills</a></li>
+   </ul>
+  </li>
+ </ul>
+</div>
+
+        </nav>
+        <div id="site-nav-right">
+            <nav id="site-crumb">
+ <div>
+  <button>
+   <img src="../res/home.png">
+  </button>
+ </div>
+ <div>
+  <a href="Index.html">Menus</a>
+ </div>
+ <div>/</div>
+ <div>
+  <a href="View.html">View Menu</a>
+ </div>
+</nav>
+
+            <div id="site-crumb-below">
+                <div id="site-toc-left">
+                    <article id="article">
+                        <h1>View Menu</h1>
+<div id="preamble">
+<div class="sectionbody">
+<div class="paragraph">
+<p>The <strong>View</strong> menu controls what is shown in the Pix window.</p>
+</div>
+<table class="tableblock frame-all grid-all stretch">
+<colgroup>
+<col style="width: 28.5714%;">
+<col style="width: 14.2857%;">
+<col style="width: 57.1429%;">
+</colgroup>
+<thead>
+<tr>
+<th class="tableblock halign-left valign-top">Command</th>
+<th class="tableblock halign-left valign-top">Shortcut</th>
+<th class="tableblock halign-left valign-top">Action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><span class="menuseq"><b class="menu">View</b>&#160;<b class="caret">&#8250;</b> <b class="menuitem">Zoom Extents</b></span></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><span class="keyseq"><kbd>Ctrl</kbd>+<kbd>E</kbd></span></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Zooms to show the whole drawing.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><span class="menuseq"><b class="menu">View</b>&#160;<b class="caret">&#8250;</b> <b class="menuitem">Show Grid</b></span></p></td>
+<td class="tableblock halign-left valign-top"></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Shows or hides the grid. Showing it also turns on <strong>Snap to Grid</strong>.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><span class="menuseq"><b class="menu">View</b>&#160;<b class="caret">&#8250;</b> <b class="menuitem">Snap to Grid</b></span></p></td>
+<td class="tableblock halign-left valign-top"></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Turns snapping to the grid on or off.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><span class="menuseq"><b class="menu">View</b>&#160;<b class="caret">&#8250;</b> <b class="menuitem">Dimension Text Size&#8230;&#8203;</b></span></p></td>
+<td class="tableblock halign-left valign-top"></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Sets the size of dimension text on the screen.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><span class="menuseq"><b class="menu">View</b>&#160;<b class="caret">&#8250;</b> <b class="menuitem">Sidebar</b></span></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><span class="keyseq"><kbd>Ctrl</kbd>+<kbd>L</kbd></span></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Shows or hides the sidebar on the right.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_zoom_extents">Zoom Extents</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p><span class="menuseq"><b class="menu">View</b>&#160;<b class="caret">&#8250;</b> <b class="menuitem">Zoom Extents</b></span> (<span class="keyseq"><kbd>Ctrl</kbd>+<kbd>E</kbd></span>) fits the entire drawing into the drawing area.
+Use it after opening a file, or when you have zoomed or panned away from the part.</p>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_show_grid_and_snap_to_grid">Show Grid and Snap to Grid</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>The grid helps you sketch quickly with round dimensions, without typing coordinates.
+<span class="menuseq"><b class="menu">View</b>&#160;<b class="caret">&#8250;</b> <b class="menuitem">Show Grid</b></span> shows a light grey graph-paper grid behind the drawing, and
+<span class="menuseq"><b class="menu">View</b>&#160;<b class="caret">&#8250;</b> <b class="menuitem">Snap to Grid</b></span> makes the cursor jump to the nearest grid point.</p>
+</div>
+<div class="imageblock">
+<div class="content">
+<a class="image" href="img/Grid.mp4"><img src="img/Grid_preview.png" alt="Demo video" width="640"></a>
+</div>
+<div class="title">Figure 1. Demo video - click to play</div>
+</div>
+<div class="paragraph">
+<p><a href="img/Grid.mp4">Demo video</a></p>
+</div>
+<div class="sect2">
+<h3 id="_turning_the_grid_on_and_off">Turning the grid on and off</h3>
+<div class="ulist">
+<ul>
+<li>
+<p><span class="menuseq"><b class="menu">View</b>&#160;<b class="caret">&#8250;</b> <b class="menuitem">Show Grid</b></span> shows or hides the grid. Showing it turns <strong>Snap to Grid</strong> on as
+well, and hiding it turns snapping off.</p>
+</li>
+<li>
+<p><span class="menuseq"><b class="menu">View</b>&#160;<b class="caret">&#8250;</b> <b class="menuitem">Snap to Grid</b></span> switches snapping on or off on its own. To see the grid without
+snapping, show the grid and then switch <strong>Snap to Grid</strong> off.</p>
+</li>
+<li>
+<p>A check mark in the menu shows which of the two is on. Both are off when Pix starts.</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_a_grid_that_follows_the_zoom">A grid that follows the zoom</h3>
+<div class="paragraph">
+<p>The grid size changes as you zoom. About 20 grid cells always span the width of the
+drawing area, and the cell size is always a round value: 1, 2 or 5 times a power of ten.
+As you zoom in, it steps down (for example 10, 5, 2, 1 mm); as you zoom out, it steps
+up again.</p>
+</div>
+<div class="paragraph">
+<p>While the grid is shown, the window title gives the current grid size and, when
+snapping is on, the snap step, for example <em>Grid 10 (snap 2)</em>. Glance at the title to
+know what a click will land on.</p>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_how_snapping_works">How snapping works</h3>
+<div class="paragraph">
+<p>Snapping uses a finer step than the visible grid: one fifth of a grid cell.</p>
+</div>
+<table class="tableblock frame-all grid-all stretch">
+<colgroup>
+<col style="width: 33.3333%;">
+<col style="width: 33.3333%;">
+<col style="width: 33.3334%;">
+</colgroup>
+<thead>
+<tr>
+<th class="tableblock halign-left valign-top">Width shown (approx.)</th>
+<th class="tableblock halign-left valign-top">Grid cell</th>
+<th class="tableblock halign-left valign-top">Snap step</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">20 mm</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">1 mm</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">0.2 mm</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">100 mm</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">5 mm</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">1 mm</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">200 mm</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">10 mm</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">2 mm</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">400 mm</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">20 mm</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">4 mm</p></td>
+</tr>
+</tbody>
+</table>
+<div class="paragraph">
+<p>Snapping to geometry comes first: an endpoint, midpoint, intersection or construction
+line near the cursor wins over the grid. The grid is only used when nothing else is in
+reach. The usual snap square shows where the point will be placed.</p>
+</div>
+<div class="admonitionblock tip">
+<table>
+<tr>
+<td class="icon">
+<div class="title">Tip</div>
+</td>
+<td class="content">
+Zoom in to place points on a finer grid, zoom out for coarser steps.
+</td>
+</tr>
+</table>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_grid_and_shift_origin">Grid and Shift Origin</h3>
+<div class="paragraph">
+<p>The grid starts at the origin. After
+<a href="../Commands/Construction/ShiftOrigin.html">Shift Origin</a> it starts at the new origin and
+turns with its rotation, and <strong>Snap to Grid</strong> snaps to that shifted grid. Opening or
+creating a drawing puts the origin, and with it the grid, back to zero.</p>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_example_a_sheet_with_two_holes">Example: a sheet with two holes</h3>
+<div class="paragraph">
+<p>A 200 mm sheet with two holes 20 mm from the corners, drawn with the mouse only:</p>
+</div>
+<div class="olist arabic">
+<ol class="arabic">
+<li>
+<p>Choose <span class="menuseq"><b class="menu">View</b>&#160;<b class="caret">&#8250;</b> <b class="menuitem">Show Grid</b></span>. <strong>Snap to Grid</strong> is switched on with it.</p>
+</li>
+<li>
+<p>Zoom until the title shows <em>Grid 20 (snap 4)</em>. Every click now lands on a multiple of
+4 mm, so 20, 100 and 200 can all be clicked directly.</p>
+</li>
+<li>
+<p>With the <a href="../Commands/Polyline/Rect.html">Rectangle</a> tool, click the corner at 0, 0
+and the opposite corner at 200, 100.</p>
+</li>
+<li>
+<p>With the <a href="../Commands/Polyline/Circle.html">Circle</a> tool, click the centre at 20, 20,
+then a point on the circle for the radius. Repeat at 180, 80 for the second hole.</p>
+</li>
+<li>
+<p>Zoom in for finer steps when you need smaller values, or type them in the input bar.</p>
+</li>
+</ol>
+</div>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_dimension_text_size">Dimension Text Size</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>Dimension text, arrows and gaps keep the <strong>same size on the screen at any zoom</strong>: they do
+not shrink to nothing when you zoom out or fill the screen when you zoom in. The
+extension lines still end exactly at the measured points.</p>
+</div>
+<div class="paragraph">
+<p><span class="menuseq"><b class="menu">View</b>&#160;<b class="caret">&#8250;</b> <b class="menuitem">Dimension Text Size&#8230;&#8203;</b></span> sets the text height in pixels (4 to 100, default 7)
+with a slider or by typing a value. The dimensions change while you move the slider;
+<b class="button">OK</b> keeps the value, <b class="button">Cancel</b> restores the old one. The setting applies to
+the screen only - the drawing and the exported DXF are not changed - and returns to 7
+when Pix is restarted.</p>
+</div>
+<div class="paragraph">
+<p>Dimensions imported from a DXF file keep their drawn size.</p>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_sidebar">Sidebar</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p><span class="menuseq"><b class="menu">View</b>&#160;<b class="caret">&#8250;</b> <b class="menuitem">Sidebar</b></span> (<span class="keyseq"><kbd>Ctrl</kbd>+<kbd>L</kbd></span>) shows or hides a panel docked on the right side of
+the window. A check mark in the menu shows whether it is open. The sidebar is divided
+by a draggable splitter:</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p><strong>Top</strong> - the <strong>Layers</strong> panel, for freezing, locking, renaming and recolouring layers
+and moving elements between them. See <a href="../Commands/Layer/LayerSetup.html">Layers</a>.</p>
+</li>
+<li>
+<p><strong>Bottom</strong> - the <strong>Claude</strong> chat, where you can ask Claude to analyse or edit the
+drawing. See <a href="../MCP/General.html">Claude chat</a>.</p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>The <strong>Layer Setup</strong> toolbar button opens the same sidebar.</p>
+</div>
+</div>
+</div>
+
+                    </article>
+                </div>
+                <div id="site-toc-holder">
+                    <aside id="site-toc">
+ <h3>Contents</h3>
+ <ul>
+  <li level="1">
+   <a href="#_zoom_extents">Zoom Extents</a>
+  </li>
+  <li level="1">
+   <a href="#_show_grid_and_snap_to_grid">Show Grid and Snap to Grid</a>
+  </li>
+  <li level="2">
+   <a href="#_turning_the_grid_on_and_off">Turning the grid on and off</a>
+  </li>
+  <li level="2">
+   <a href="#_a_grid_that_follows_the_zoom">A grid that follows the zoom</a>
+  </li>
+  <li level="2">
+   <a href="#_how_snapping_works">How snapping works</a>
+  </li>
+  <li level="2">
+   <a href="#_grid_and_shift_origin">Grid and Shift Origin</a>
+  </li>
+  <li level="2">
+   <a href="#_example_a_sheet_with_two_holes">Example: a sheet with two holes</a>
+  </li>
+  <li level="1">
+   <a href="#_dimension_text_size">Dimension Text Size</a>
+  </li>
+  <li level="1">
+   <a href="#_sidebar">Sidebar</a>
+  </li>
+ </ul>
+</aside>
+
+                    <button id="toc-toggle" type="button" onclick="sTocToggle()" title="Show contents" aria-controls="site-toc" aria-expanded="false"><i class="fa fa-angle-double-left"></i></button>
+                </div>
+            </div>
+            <nav class="pagination">
+ <span class="prev"><a href="Edit.html">Edit Menu</a></span>
+ <span class="next"><a href="Part.html">Part Menu</a></span>
+</nav>
+
+        </div>
+        <div id="searchbox">
+          <input id="searchinput" type="search" placeholder="Search... (Key: F)" autocomplete="false" size="30" />
+          <ul id="results"></ul>
+        </div>
+    </div>
+    <footer id="site-footer">
+        <div class="left">
+            <p>&nbsp;&nbsp;Copyright &copy; 2025 TRUMPF Metamation. All rights reserved.</p>
+        </div>
+        <div class="middle"></div>
+        <div class="right">
+            <p>Compiled by Bento</p>
+            <img src="../res/bento.png" />
+        </div>
+    </footer>
+    <script>
+        // The baseLevel is used to assign the search result pages.
+        var baseLevel = "../res".replace("res", "");
+    </script>
+    <script src="https://unpkg.com/lunr/lunr.js"></script>
+    <script src="../res/index.js"></script>
+    <script src="../res/files.js"></script>
+    <script src="../res/site.js"></script>
+
+    
+</body>
+</html>

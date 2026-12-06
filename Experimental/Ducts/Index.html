@@ -1,0 +1,226 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="../../res/fonts/fonts.css">
+  <link rel="stylesheet" href="../../res/bento.css">
+  <link rel="stylesheet" href="../../res/site.css">
+  <link rel="stylesheet" href="../../res/tree.css">
+  <link rel="stylesheet" href="../../res/sibling.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  
+  <title>Parametric Ducts</title>
+</head>
+<body id="site-body" onload="sLoaded()">
+    <script>
+        // Restore the TOC panel state before first paint (default: collapsed).
+        try { if (localStorage.getItem("bento-toc") == "open") document.body.classList.add("toc-open"); } catch (e) { }
+    </script>
+    <header id="site-header">
+        <div id="header-logo"><img src="../../img/white-logo.png" width="103" height="34" /></div>
+        <div><p>Pix User Manual</p></div>
+    </header>
+    <div id="site-main">
+        <nav id="site-nav">
+            <div class="treesite">
+ <ul>
+  <li><button class="tree blank"></button><a href="../../Index.html">Welcome to Pix</a></li>
+  <li><button class="tree blank"></button><a href="../../Installation.html">Installation</a></li>
+  <li>
+   <button class="tree closed"></button>
+   <a href="../../Commands/Index.html">Toolbar commands</a>
+   <ul class="hide">
+    <li>
+     <button class="tree closed"></button>
+     <a href="../../Commands/Selection/Index.html">Selection</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../../Commands/Selection/Pick.html">Pick</a></li>
+      <li><button class="tree blank"></button><a href="../../Commands/Selection/Measure.html">Measure</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../../Commands/Draw/Index.html">Draw</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../../Commands/Draw/Line.html">Line</a></li>
+      <li><button class="tree blank"></button><a href="../../Commands/Draw/LineParallel.html">Parallel line</a></li>
+      <li><button class="tree blank"></button><a href="../../Commands/Draw/LinePerp.html">Perpendicular line</a></li>
+      <li><button class="tree blank"></button><a href="../../Commands/Draw/Arc.html">Arc</a></li>
+      <li><button class="tree blank"></button><a href="../../Commands/Draw/Arc2P.html">2-Point arc</a></li>
+      <li><button class="tree blank"></button><a href="../../Commands/Draw/Arc3P.html">3-Point arc</a></li>
+      <li><button class="tree blank"></button><a href="../../Commands/Draw/ArcTangent.html">Tangent-Point arc</a></li>
+      <li><button class="tree blank"></button><a href="../../Commands/Draw/Point.html">Point</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../../Commands/DrawShapes/Index.html">Draw shapes</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../../Commands/DrawShapes/Circle.html">Circle</a></li>
+      <li><button class="tree blank"></button><a href="../../Commands/DrawShapes/Circle2P.html">2-Point circle</a></li>
+      <li><button class="tree blank"></button><a href="../../Commands/DrawShapes/Circle3P.html">3-Point circle</a></li>
+      <li><button class="tree blank"></button><a href="../../Commands/DrawShapes/Rect.html">Rectangle</a></li>
+      <li><button class="tree blank"></button><a href="../../Commands/DrawShapes/RectCenter.html">Center-Point rectangle</a></li>
+      <li><button class="tree blank"></button><a href="../../Commands/DrawShapes/PolyInscribe.html">Inscribed polygon</a></li>
+      <li><button class="tree blank"></button><a href="../../Commands/DrawShapes/PolyCircumscribe.html">Circumscribed polygon</a></li>
+      <li><button class="tree blank"></button><a href="../../Commands/DrawShapes/PolyEdge.html">Edge polygon</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../../Commands/EditEdge/Index.html">Edit edges</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../../Commands/EditEdge/Fillet.html">Fillet</a></li>
+      <li><button class="tree blank"></button><a href="../../Commands/EditEdge/Chamfer.html">Chamfer</a></li>
+      <li><button class="tree blank"></button><a href="../../Commands/EditEdge/InFillet.html">Inside fillet</a></li>
+      <li><button class="tree blank"></button><a href="../../Commands/EditEdge/CornerStep.html">Corner step</a></li>
+      <li><button class="tree blank"></button><a href="../../Commands/EditEdge/EdgeRecess.html">Edge recess</a></li>
+      <li><button class="tree blank"></button><a href="../../Commands/EditEdge/EdgeU.html">Edge U-Cut</a></li>
+      <li><button class="tree blank"></button><a href="../../Commands/EditEdge/EdgeV.html">Edge V-Cut</a></li>
+      <li><button class="tree blank"></button><a href="../../Commands/EditEdge/KeySlot.html">Key slot</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../../Commands/Modify/Index.html">Modify</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../../Commands/Modify/Move.html">Move</a></li>
+      <li><button class="tree blank"></button><a href="../../Commands/Modify/Rotate.html">Rotate</a></li>
+      <li><button class="tree blank"></button><a href="../../Commands/Modify/Scale.html">Scale</a></li>
+      <li><button class="tree blank"></button><a href="../../Commands/Modify/Mirror.html">Mirror</a></li>
+      <li><button class="tree blank"></button><a href="../../Commands/Modify/RectArray.html">Rectangular array</a></li>
+      <li><button class="tree blank"></button><a href="../../Commands/Modify/PolarArray.html">Polar array</a></li>
+      <li><button class="tree blank"></button><a href="../../Commands/Modify/Trim.html">Trim</a></li>
+      <li><button class="tree blank"></button><a href="../../Commands/Modify/Extend.html">Extend</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../../Commands/Dimensions/Index.html">Dimensions</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../../Commands/Dimensions/Dim2P.html">Linear Dimension</a></li>
+      <li><button class="tree blank"></button><a href="../../Commands/Dimensions/DimBaseline.html">Baseline Dimension</a></li>
+      <li><button class="tree blank"></button><a href="../../Commands/Dimensions/DimContinue.html">Continue Dimension</a></li>
+      <li><button class="tree blank"></button><a href="../../Commands/Dimensions/DimAngle.html">Angle Dimension</a></li>
+      <li><button class="tree blank"></button><a href="../../Commands/Dimensions/DimAngle3P.html">3-Point Angle Dimension</a></li>
+      <li><button class="tree blank"></button><a href="../../Commands/Dimensions/DimRadius.html">Radius Dimension</a></li>
+      <li><button class="tree blank"></button><a href="../../Commands/Dimensions/DimDiameter.html">Diameter Dimension</a></li>
+      <li><button class="tree blank"></button><a href="../../Commands/Dimensions/DimCallout.html">Callout Dimension</a></li>
+      <li><button class="tree blank"></button><a href="../../Commands/Dimensions/DimSegment.html">Segment Dimension</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../../Commands/Cleanup/Index.html">Cleanup</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../../Commands/Cleanup/Join.html">Join</a></li>
+      <li><button class="tree blank"></button><a href="../../Commands/Cleanup/Decurve.html">Decurve</a></li>
+      <li><button class="tree blank"></button><a href="../../Commands/Cleanup/RemoveSmallSegs.html">Remove Small Segments</a></li>
+      <li><button class="tree blank"></button><a href="../../Commands/Cleanup/MarkOpenPlines.html">Mark Open Polylines</a></li>
+      <li><button class="tree blank"></button><a href="../../Commands/Cleanup/HighlightOverlaps.html">Highlight Overlaps</a></li>
+      <li><button class="tree blank"></button><a href="../../Commands/Cleanup/MarkNonTangent.html">Mark Non-Tangent Corners</a></li>
+      <li><button class="tree blank"></button><a href="../../Commands/Cleanup/MarkLargeRadius.html">Mark Large Radius</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../../Commands/Setup/Index.html">Setup</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../../Commands/Setup/LayerSetup.html">Layer Setup</a></li>
+      <li><button class="tree blank"></button><a href="../../Commands/Setup/ShiftOrigin.html">Shift Origin</a></li>
+     </ul>
+    </li>
+   </ul>
+  </li>
+  <li><button class="tree blank"></button><a href="../../Demo.html">Demo Videos</a></li>
+  <li>
+   <button class="tree open"></button>
+   <a href="../Index.html">Experimental features</a>
+   <ul>
+    <li><button class="tree blank"></button><a href="../Extract/Index.html">Extract Parts</a></li>
+    <li><button class="tree blank"></button><a href="../Outercontour/Index.html">Create Outer Contour</a></li>
+    <li><button class="tree blank"></button><a href="../Followpath/Index.html">Find Inner</a></li>
+    <li><button class="tree blank"></button><a href="../overlaydelete/Index.html">Overlay deletion</a></li>
+    <li><button class="tree blank"></button><a href="../Layers/Index.html">Layers</a></li>
+    <li><button class="tree blank"></button><a href="../technology/Index.html">Annotate Technology</a></li>
+    <li><button class="tree blank"></button><a href="../perforate/Index.html">Perforate</a></li>
+    <li><button class="tree blank"></button><a href="../inch/Index.html">Metric Inch</a></li>
+    <li><button class="tree blank"></button><a class="active" href="Index.html">Parametric Ducts</a></li>
+   </ul>
+  </li>
+ </ul>
+</div>
+
+        </nav>
+        <div id="site-nav-right">
+            <nav id="site-crumb">
+ <div>
+  <button>
+   <img src="../../res/home.png">
+  </button>
+ </div>
+ <div>
+  <a href="../Index.html">Experimental features</a>
+ </div>
+ <div>/</div>
+ <div>
+  <a href="Index.html">Parametric Ducts</a>
+ </div>
+</nav>
+
+            <div id="site-crumb-below">
+                <div id="site-toc-left">
+                    <article id="article">
+                        <h1>Parametric Ducts</h1>
+<div class="paragraph">
+<p>The parametric ducts feature allows you to create and manipulate duct geometries with predefined parameters, ensuring consistency and accuracy throughout the design process.</p>
+</div>
+<div class="paragraph">
+<p>Demo video
+<a href="img/Duct.mp4">Demo example</a></p>
+</div>
+<div class="imageblock">
+<div class="content">
+<img src="img/screen.png" alt="screen">
+</div>
+</div>
+
+                    </article>
+                </div>
+                <div id="site-toc-holder">
+                    <aside id="site-toc"></aside>
+                    <button id="toc-toggle" type="button" onclick="sTocToggle()" title="Show contents" aria-controls="site-toc" aria-expanded="false"><i class="fa fa-angle-double-left"></i></button>
+                </div>
+            </div>
+            <nav class="pagination">
+ <span class="prev"><a href="../inch/Index.html">Metric Inch</a></span>
+</nav>
+
+        </div>
+        <div id="searchbox">
+          <input id="searchinput" type="search" placeholder="Search... (Key: F)" autocomplete="false" size="30" />
+          <ul id="results"></ul>
+        </div>
+    </div>
+    <footer id="site-footer">
+        <div class="left">
+            <p>&nbsp;&nbsp;Copyright &copy; 2025 TRUMPF Metamation. All rights reserved.</p>
+        </div>
+        <div class="middle"></div>
+        <div class="right">
+            <p>Compiled by Bento</p>
+            <img src="../../res/bento.png" />
+        </div>
+    </footer>
+    <script>
+        // The baseLevel is used to assign the search result pages.
+        var baseLevel = "../../res".replace("res", "");
+    </script>
+    <script src="https://unpkg.com/lunr/lunr.js"></script>
+    <script src="../../res/index.js"></script>
+    <script src="../../res/files.js"></script>
+    <script src="../../res/site.js"></script>
+
+    
+</body>
+</html>
