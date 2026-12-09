@@ -1,0 +1,534 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="../../res/fonts/fonts.css">
+  <link rel="stylesheet" href="../../res/bento.css">
+  <link rel="stylesheet" href="../../res/site.css">
+  <link rel="stylesheet" href="../../res/tree.css">
+  <link rel="stylesheet" href="../../res/sibling.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  
+  <title>Common Shapes</title>
+</head>
+<body id="site-body" onload="sLoaded()">
+    <script>
+        // Restore the TOC panel state before first paint (default: collapsed).
+        try { if (localStorage.getItem("bento-toc") == "open") document.body.classList.add("toc-open"); } catch (e) { }
+    </script>
+    <header id="site-header">
+        <div id="header-logo"><img src="../../img/white-logo.png" width="103" height="34" /></div>
+        <div><p>Pix User Manual</p></div>
+    </header>
+    <div id="site-main">
+        <nav id="site-nav">
+            <div class="treesite">
+ <ul>
+  <li><button class="tree blank"></button><a href="../../Index.html">Welcome to Pix</a></li>
+  <li><button class="tree blank"></button><a href="../../Overview.html">Toolbar overview</a></li>
+  <li>
+   <button class="tree closed"></button>
+   <a href="../../Workflows/Index.html">Workflows</a>
+   <ul class="hide">
+    <li><button class="tree blank"></button><a href="../../Workflows/ExtractParts.html">Extract Parts</a></li>
+    <li><button class="tree blank"></button><a href="../../Workflows/CleanImport.html">Cleaning up an imported drawing</a></li>
+    <li><button class="tree blank"></button><a href="../../Workflows/AutocleanupOverview.html">Autocleanup at a Glance</a></li>
+    <li><button class="tree blank"></button><a href="../../Workflows/Technology.html">Annotate Technology</a></li>
+    <li><button class="tree blank"></button><a href="../../Workflows/Layers.html">Layers at a Glance</a></li>
+    <li><button class="tree blank"></button><a href="../../Workflows/ConstructionLines.html">Construction Lines at a Glance</a></li>
+    <li><button class="tree blank"></button><a href="../../Workflows/SheetMetalOverview.html">Sheet Metal at a Glance</a></li>
+   </ul>
+  </li>
+  <li>
+   <button class="tree closed"></button>
+   <a href="../../Menus/Index.html">Menus</a>
+   <ul class="hide">
+    <li><button class="tree blank"></button><a href="../../Menus/File.html">File Menu</a></li>
+    <li><button class="tree blank"></button><a href="../../Menus/Edit.html">Edit Menu</a></li>
+    <li><button class="tree blank"></button><a href="../../Menus/View.html">View Menu</a></li>
+    <li><button class="tree blank"></button><a href="../../Menus/Part.html">Part Menu</a></li>
+   </ul>
+  </li>
+  <li>
+   <button class="tree open"></button>
+   <a href="../Index.html">Toolbar commands</a>
+   <ul>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Select/Index.html">Select</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Select/Pick.html">Pick</a></li>
+      <li><button class="tree blank"></button><a href="../Select/Info.html">Info</a></li>
+      <li><button class="tree blank"></button><a href="../Select/Measure.html">Measure</a></li>
+      <li><button class="tree blank"></button><a href="../Select/SelectText.html">Select Text</a></li>
+      <li><button class="tree blank"></button><a href="../Select/SelectTriangle.html">Select Triangle</a></li>
+      <li><button class="tree blank"></button><a href="../Select/SelectOuterContour.html">Select Outer Contour</a></li>
+      <li><button class="tree blank"></button><a href="../Select/SelectPolylines.html">Select Polylines</a></li>
+      <li><button class="tree blank"></button><a href="../Select/SelectDimensions.html">Select Dimensions</a></li>
+      <li><button class="tree blank"></button><a href="../Select/SelectHairCross.html">Select Hair Cross</a></li>
+      <li><button class="tree blank"></button><a href="../Select/SelectConcentricCircle.html">Select Outer Concentric Circle</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Line/Index.html">Line</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Line/Line.html">Line</a></li>
+      <li><button class="tree blank"></button><a href="../Line/Lines.html">Polyline</a></li>
+      <li><button class="tree blank"></button><a href="../Line/LineParallel.html">Parallel line</a></li>
+      <li><button class="tree blank"></button><a href="../Line/LinePerp.html">Perpendicular line</a></li>
+      <li><button class="tree blank"></button><a href="../Line/Arc.html">Arc</a></li>
+      <li><button class="tree blank"></button><a href="../Line/Arc2P.html">2-Point arc</a></li>
+      <li><button class="tree blank"></button><a href="../Line/Arc3P.html">3-Point arc</a></li>
+      <li><button class="tree blank"></button><a href="../Line/ArcTangent.html">Tangent-Point arc</a></li>
+      <li><button class="tree blank"></button><a href="../Line/Point.html">Point</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Polyline/Index.html">Polyline</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Polyline/Circle.html">Circle</a></li>
+      <li><button class="tree blank"></button><a href="../Polyline/Circle2P.html">2-Point circle</a></li>
+      <li><button class="tree blank"></button><a href="../Polyline/Circle3P.html">3-Point circle</a></li>
+      <li><button class="tree blank"></button><a href="../Polyline/Rect.html">Rectangle</a></li>
+      <li><button class="tree blank"></button><a href="../Polyline/RectCenter.html">Center-Point rectangle</a></li>
+      <li><button class="tree blank"></button><a href="../Polyline/PolyInscribe.html">Inscribed polygon</a></li>
+      <li><button class="tree blank"></button><a href="../Polyline/PolyCircumscribe.html">Circumscribed polygon</a></li>
+      <li><button class="tree blank"></button><a href="../Polyline/PolyEdge.html">Edge polygon</a></li>
+      <li><button class="tree blank"></button><a href="../Polyline/ExplodePolyline.html">Explode Polyline</a></li>
+      <li><button class="tree blank"></button><a href="../Polyline/JoinPolylines.html">Join Polylines</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Corner/Index.html">Corner</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Corner/Fillet.html">Fillet</a></li>
+      <li><button class="tree blank"></button><a href="../Corner/Chamfer.html">Chamfer</a></li>
+      <li><button class="tree blank"></button><a href="../Corner/InFillet.html">Inside fillet</a></li>
+      <li><button class="tree blank"></button><a href="../Corner/CornerStep.html">Corner step</a></li>
+      <li><button class="tree blank"></button><a href="../Corner/EdgeRecess.html">Edge recess</a></li>
+      <li><button class="tree blank"></button><a href="../Corner/EdgeU.html">Edge U-Cut</a></li>
+      <li><button class="tree blank"></button><a href="../Corner/EdgeV.html">Edge V-Cut</a></li>
+      <li><button class="tree blank"></button><a href="../Corner/KeySlot.html">Key slot</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Extend/Index.html">Extend</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Extend/Trim.html">Trim</a></li>
+      <li><button class="tree blank"></button><a href="../Extend/Extend.html">Extend</a></li>
+      <li><button class="tree blank"></button><a href="../Extend/Divide.html">Divide</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Construction/Index.html">Construction</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Construction/ShiftOrigin.html">Shift Origin</a></li>
+      <li><button class="tree blank"></button><a href="../Construction/ConsLine.html">Construction Line</a></li>
+      <li><button class="tree blank"></button><a href="../Construction/ConsHorz.html">Horizontal Construction Line</a></li>
+      <li><button class="tree blank"></button><a href="../Construction/ConsVert.html">Vertical Construction Line</a></li>
+      <li><button class="tree blank"></button><a href="../Construction/ConsParallel.html">Parallel construction line</a></li>
+      <li><button class="tree blank"></button><a href="../Construction/ConsCircle.html">Construction Circle</a></li>
+      <li><button class="tree blank"></button><a href="../Construction/ConsText.html">Helper Text</a></li>
+      <li><button class="tree blank"></button><a href="../Construction/ConsDel.html">Delete construction lines</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Modify/Index.html">Modify</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Modify/Move.html">Move</a></li>
+      <li><button class="tree blank"></button><a href="../Modify/Rotate.html">Rotate</a></li>
+      <li><button class="tree blank"></button><a href="../Modify/Scale.html">Scale</a></li>
+      <li><button class="tree blank"></button><a href="../Modify/Mirror.html">Mirror</a></li>
+      <li><button class="tree blank"></button><a href="../Modify/RectArray.html">Rectangular array</a></li>
+      <li><button class="tree blank"></button><a href="../Modify/PolarArray.html">Polar array</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Dimension/Index.html">Dimension</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Dimension/Dim2P.html">Linear Dimension</a></li>
+      <li><button class="tree blank"></button><a href="../Dimension/DimBaseline.html">Baseline Dimension</a></li>
+      <li><button class="tree blank"></button><a href="../Dimension/DimContinue.html">Continue Dimension</a></li>
+      <li><button class="tree blank"></button><a href="../Dimension/DimAngle.html">Angle Dimension</a></li>
+      <li><button class="tree blank"></button><a href="../Dimension/DimAngle3P.html">3-Point Angle Dimension</a></li>
+      <li><button class="tree blank"></button><a href="../Dimension/DimRadius.html">Radius Dimension</a></li>
+      <li><button class="tree blank"></button><a href="../Dimension/DimDiameter.html">Diameter Dimension</a></li>
+      <li><button class="tree blank"></button><a href="../Dimension/DimCallout.html">Callout Dimension</a></li>
+      <li><button class="tree blank"></button><a href="../Dimension/DimSegment.html">Segment Dimension</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree open"></button>
+     <a href="Index.html">Shapes</a>
+     <ul>
+      <li><button class="tree blank"></button><a href="Union.html">Union</a></li>
+      <li><button class="tree blank"></button><a href="Intersect.html">Intersect</a></li>
+      <li><button class="tree blank"></button><a href="Subtract.html">Subtract</a></li>
+      <li><button class="tree blank"></button><a href="Offset.html">Offset</a></li>
+      <li><button class="tree blank"></button><a href="TruetypeText.html">TrueType Text</a></li>
+      <li><button class="tree blank"></button><a href="MarkText.html">Mark Text</a></li>
+      <li><button class="tree blank"></button><a class="active" href="CommonShapes.html">Common Shapes</a></li>
+      <li><button class="tree blank"></button><a href="ParametricDucts.html">Parametric Duct</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Bend/Index.html">Bend</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Bend/EditBend.html">Bend</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../SheetMetal/Index.html">Sheet Metal</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../SheetMetal/BendHelper.html">Bend Helper</a></li>
+      <li><button class="tree blank"></button><a href="../SheetMetal/SupportTriangle.html">Support triangle</a></li>
+      <li><button class="tree blank"></button><a href="../SheetMetal/CreateSymmetrical.html">Create Symmetrical</a></li>
+      <li><button class="tree blank"></button><a href="../SheetMetal/Voronoi.html">Voronoi Perforation</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Cleanup/Index.html">Cleanup</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Cleanup/Join.html">Join</a></li>
+      <li><button class="tree blank"></button><a href="../Cleanup/Decurve.html">Decurve</a></li>
+      <li><button class="tree blank"></button><a href="../Cleanup/RemoveSmallSegs.html">Remove Small Segments</a></li>
+      <li><button class="tree blank"></button><a href="../Cleanup/MarkOpenPlines.html">Mark Open Polylines</a></li>
+      <li><button class="tree blank"></button><a href="../Cleanup/HighlightOverlaps.html">Highlight Overlaps</a></li>
+      <li><button class="tree blank"></button><a href="../Cleanup/MarkNonTangent.html">Mark Non-Tangent Corners</a></li>
+      <li><button class="tree blank"></button><a href="../Cleanup/MarkLargeRadius.html">Mark Large Radius</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Autocleanup/Index.html">Autocleanup</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Autocleanup/CreateOuter.html">Create Outer Contour</a></li>
+      <li><button class="tree blank"></button><a href="../Autocleanup/FindInner.html">Find Inner</a></li>
+      <li><button class="tree blank"></button><a href="../Autocleanup/DeleteOverlays.html">Delete Overlays</a></li>
+      <li><button class="tree blank"></button><a href="../Autocleanup/AutoBendlines.html">Auto Bend Lines</a></li>
+     </ul>
+    </li>
+    <li>
+     <button class="tree closed"></button>
+     <a href="../Layer/Index.html">Layer</a>
+     <ul class="hide">
+      <li><button class="tree blank"></button><a href="../Layer/LayerSetup.html">Layer Setup</a></li>
+     </ul>
+    </li>
+   </ul>
+  </li>
+  <li>
+   <button class="tree closed"></button>
+   <a href="../../MCP/Index.html">AI Assistant (MCP)</a>
+   <ul class="hide">
+    <li><button class="tree blank"></button><a href="../../MCP/General.html">General</a></li>
+    <li><button class="tree blank"></button><a href="../../MCP/Skills.html">Skills</a></li>
+    <li><button class="tree blank"></button><a href="../../MCP/Install.html">Install</a></li>
+   </ul>
+  </li>
+ </ul>
+</div>
+
+        </nav>
+        <div id="site-nav-right">
+            <nav id="site-crumb">
+ <div>
+  <button>
+   <img src="../../res/home.png">
+  </button>
+ </div>
+ <div>
+  <a href="../Index.html">Toolbar commands</a>
+ </div>
+ <div>/</div>
+ <div>
+  <a href="Index.html">Shapes</a>
+ </div>
+ <div>/</div>
+ <div>
+  <a href="CommonShapes.html">Common Shapes</a>
+ </div>
+</nav>
+
+            <div id="site-crumb-below">
+                <div id="site-toc-left">
+                    <article id="article">
+                        <h1>Common Shapes</h1>
+<div id="preamble">
+<div class="sectionbody">
+<div class="paragraph">
+<p>The <strong>Common Shapes</strong> <span class="image"><img src="img/CommonShapes.png" alt="Common Shapes" width="16"></span> tool places standard
+shapes such as rectangles, obrounds, D-holes, keyholes and slots, built from a few
+dimensions. A shape can be placed on its own or repeated in a line, a grid, a bolt
+circle or along an arc.</p>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_using_the_mouse">Using the mouse</h2>
+<div class="sectionbody">
+<div class="olist arabic">
+<ol class="arabic">
+<li>
+<p>Select the <strong>Common Shapes</strong> tool. The <strong>Common Shapes</strong> window opens.</p>
+</li>
+<li>
+<p>Click a shape in the row of icons at the top of the window.</p>
+</li>
+<li>
+<p>Enter its dimensions in the boxes next to the preview.</p>
+</li>
+<li>
+<p>If you want more than one copy, choose a pattern from the list on the right and
+enter its values.</p>
+</li>
+<li>
+<p>If needed, click a dot in the preview to choose the point the shape is held by.</p>
+</li>
+<li>
+<p>Move the mouse over the drawing. The shapes follow the cursor as a preview.</p>
+</li>
+<li>
+<p>Click to place them.</p>
+</li>
+</ol>
+</div>
+<div class="paragraph">
+<p>The tool stays active, so every further click places the shapes again. Close the window
+or press <kbd>Esc</kbd> in it to end the tool.</p>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_using_the_keyboard">Using the keyboard</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>Set up the shape in the <strong>Common Shapes</strong> window, then type the <strong>Position</strong> into the
+input bar as <em>X,Y</em> and press <kbd>Enter</kbd>.</p>
+</div>
+<div class="paragraph">
+<p>You can use either <strong>Absolute</strong> or <strong>Polar</strong> methods to
+<a href="../../UserInterface.html#_coordinates_types">specify coordinates</a>.</p>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_the_common_shapes_window">The Common Shapes window</h2>
+<div class="sectionbody">
+<div class="imageblock">
+<div class="content">
+<img src="img/CommonShapes-window.png" alt="Common Shapes window" width="519">
+</div>
+<div class="title">Figure 1. The Common Shapes window with the Circle selected</div>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p><strong>Icons</strong> — one button per shape. Hover over an icon to see the name of the shape.
+The selected shape is highlighted.</p>
+</li>
+<li>
+<p><strong>Preview</strong> — the shape with its current dimensions. The dots are the points it can be
+held by, and the gold dot is the one in use.</p>
+</li>
+<li>
+<p><strong>Shape values</strong> — the name of the shape and one box per dimension, in mm. The last
+box, <strong>Angle</strong>, turns the shape about its centre, in degrees.</p>
+</li>
+<li>
+<p><strong>Pattern</strong> — the list of patterns, with one box per pattern value below it.</p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>Changes take effect as you type: the preview and the shapes at the cursor update at
+once. If a value is not a number, its box turns red. If the values cannot form the
+shape (a corner radius larger than half the width, for example), the window shows
+<em>These values cannot form the shape.</em> and nothing is placed until you correct them.</p>
+</div>
+<div class="paragraph">
+<p>The window remembers the shape, the values and the pattern, and it reopens where you
+last left it.</p>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_shapes">Shapes</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>The catalogue contains 46 shapes. They are drawn here with their default dimensions.</p>
+</div>
+<div class="imageblock">
+<div class="content">
+<img src="img/CommonShapes-catalogue.png" alt="Common Shapes catalogue" width="805">
+</div>
+<div class="title">Figure 2. The shapes of the Common Shapes tool</div>
+</div>
+<div class="paragraph">
+<p>The dimensions are named as in the drawings of the shape catalogue: <strong>a</strong> and <strong>b</strong> are
+usually the width and the height, <strong>d</strong> a diameter, <strong>r</strong> a radius, <strong>c</strong> a chamfer or a
+remaining width, <strong>t</strong> the width of a slot, and <strong>ang</strong> an angle in degrees. The preview
+shows what each value changes.</p>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_patterns">Patterns</h2>
+<div class="sectionbody">
+<table class="tableblock frame-all grid-all stretch">
+<colgroup>
+<col style="width: 25%;">
+<col style="width: 75%;">
+</colgroup>
+<thead>
+<tr>
+<th class="tableblock halign-left valign-top">Pattern</th>
+<th class="tableblock halign-left valign-top">Values</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><strong>Single</strong></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">One shape.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><strong>Line</strong></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><strong>Copies</strong> shapes, <strong>Pitch</strong> apart, in the direction of <strong>Angle</strong>.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><strong>Grid</strong></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><strong>Columns</strong> × <strong>Rows</strong> shapes, <strong>Column pitch</strong> and <strong>Row pitch</strong> apart. <strong>Angle</strong>
+turns the whole grid.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><strong>BoltCircle</strong></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><strong>Copies</strong> shapes evenly spaced on a circle of <strong>Radius</strong>, the first one
+at <strong>Start angle</strong>.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><strong>Arc</strong></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><strong>Copies</strong> shapes on a circle of <strong>Radius</strong>, the first one at <strong>Start angle</strong> and
+each further one <strong>Pitch angle</strong> on.</p></td>
+</tr>
+</tbody>
+</table>
+<div class="imageblock">
+<div class="content">
+<img src="img/CommonShapes-patterns.png" alt="Common Shapes patterns" width="805">
+</div>
+<div class="title">Figure 3. The patterns</div>
+</div>
+<div class="paragraph">
+<p>Each count is limited to 50.</p>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_hold_point">Hold point</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>The point you click is where the hold point of the shape goes. You can hold a shape
+by its centre (the default), by any of its corners, or by the midpoint or centre of any
+of its arcs. Click the dot in the preview to choose it. When you pick another shape,
+the hold point goes back to the centre.</p>
+</div>
+<div class="paragraph">
+<p>In a <strong>Line</strong> or <strong>Grid</strong> pattern, the hold point belongs to the first shape. A
+<strong>BoltCircle</strong> or <strong>Arc</strong> pattern is always held by the centre of its circle, and the
+shapes turn with the circle.</p>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_notes">Notes</h2>
+<div class="sectionbody">
+<div class="ulist">
+<ul>
+<li>
+<p>The shapes are added to the current layer as closed polylines.</p>
+</li>
+<li>
+<p>Each click adds all the shapes of the pattern in one step, which can be undone with
+<span class="keyseq"><kbd>Ctrl</kbd>+<kbd>Z</kbd></span>.</p>
+</li>
+</ul>
+</div>
+</div>
+</div>
+
+                    </article>
+                </div>
+                <div id="site-toc-holder">
+                    <aside id="site-toc">
+ <h3>Contents</h3>
+ <ul>
+  <li level="1">
+   <a href="#_using_the_mouse">Using the mouse</a>
+  </li>
+  <li level="1">
+   <a href="#_using_the_keyboard">Using the keyboard</a>
+  </li>
+  <li level="1">
+   <a href="#_the_common_shapes_window">The Common Shapes window</a>
+  </li>
+  <li level="1">
+   <a href="#_shapes">Shapes</a>
+  </li>
+  <li level="1">
+   <a href="#_patterns">Patterns</a>
+  </li>
+  <li level="1">
+   <a href="#_hold_point">Hold point</a>
+  </li>
+  <li level="1">
+   <a href="#_notes">Notes</a>
+  </li>
+ </ul>
+</aside>
+
+                    <button id="toc-toggle" type="button" onclick="sTocToggle()" title="Show contents" aria-controls="site-toc" aria-expanded="false"><i class="fa fa-angle-double-left"></i></button>
+                </div>
+            </div>
+            <nav class="pagination">
+ <span class="prev"><a href="MarkText.html">Mark Text</a></span>
+ <span class="next"><a href="ParametricDucts.html">Parametric Duct</a></span>
+</nav>
+
+        </div>
+        <div id="searchbox">
+          <input id="searchinput" type="search" placeholder="Search... (Key: F)" autocomplete="false" size="30" />
+          <ul id="results"></ul>
+        </div>
+    </div>
+    <footer id="site-footer">
+        <div class="left">
+            <p>&nbsp;&nbsp;Copyright &copy; 2025 TRUMPF Metamation. All rights reserved.</p>
+        </div>
+        <div class="middle"></div>
+        <div class="right">
+            <p>Compiled by Bento</p>
+            <img src="../../res/bento.png" />
+        </div>
+    </footer>
+    <script>
+        // The baseLevel is used to assign the search result pages.
+        var baseLevel = "../../res".replace("res", "");
+    </script>
+    <script src="https://unpkg.com/lunr/lunr.js"></script>
+    <script src="../../res/index.js"></script>
+    <script src="../../res/files.js"></script>
+    <script src="../../res/site.js"></script>
+
+    
+</body>
+</html>
